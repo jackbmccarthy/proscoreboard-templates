@@ -28,9 +28,9 @@ body:has(.isComplete[style*="opacity: 1"]) .isMatchStarted{opacity:0!important}
 .board:has(.isInBetweenGames[style*="opacity: 1"]) .gtag .nx{display:inline}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.stage{position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:0 0 5vh;pointer-events:none}
+.stage{position:fixed;inset:0;display:flex;align-items:flex-start;justify-content:flex-start;padding:24px 0 0 24px;pointer-events:none}
 .board{font-size:1.3vw;font-family:"Avenir Next Condensed","DIN Condensed","Roboto Condensed","Arial Narrow",Arial,sans-serif;color:#fff;width:max-content;-webkit-font-smoothing:antialiased}
-.grid{display:grid;grid-template-columns:19em 4.8em 1em 4.8em 19em;grid-template-rows:auto 1.9em 3.6em 2.2em 2em;filter:drop-shadow(0 .4em 1em rgba(0,0,0,.5))}
+.grid{display:grid;grid-template-columns:19em 4.8em 1em 4.8em 19em;grid-template-rows:auto 3.6em 2.2em 2em 1.9em;filter:drop-shadow(0 .4em 1em rgba(0,0,0,.5))}
 /* team tie: its own strip above everything, the player match below it */
 .tiebar{grid-column:1 / -1;grid-row:1;justify-self:center;display:none;align-items:center;gap:.7em;width:36em;min-height:2.4em;margin-bottom:.35em;padding:.2em .8em;border-radius:.3em;background:#062a33;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
 .board:has(.tname:not(:empty)) .tiebar{display:flex}
@@ -43,10 +43,10 @@ body:has(.isComplete[style*="opacity: 1"]) .isMatchStarted{opacity:0!important}
 .tbox .tscore{font-size:1.2em}
 .board:has(.tname:not(:empty)):not(:has(.name:not(:empty))) .grid>:not(.tiebar){display:none!important}
 .board:has(.tname:not(:empty)):not(:has(.name:not(:empty))) .tiebar{font-size:1.3em;width:36em;min-height:3em;margin:0}
-.top{grid-column:1;grid-row:2;justify-self:start;max-width:100%;overflow:hidden;display:flex;align-items:center;height:1.9em;padding:0 1em;border-radius:.3em .3em 0 0;background:#0b3d48;color:#e9f6f8;font-size:1em;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.top{grid-column:1;grid-row:4;justify-self:start;max-width:100%;overflow:hidden;display:flex;align-items:center;height:1.9em;padding:0 1em;border-radius:0 0 .3em .3em;background:#0b3d48;color:#e9f6f8;font-size:1em;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 .top:not(:has(.meta>:not(.sep):not(:empty))){visibility:hidden}
 .top .meta{min-width:0}
-.plate{grid-row:3;display:flex;align-items:center;gap:.55em;min-width:0;background:#062a33}
+.plate{grid-row:2;display:flex;align-items:center;gap:.55em;min-width:0;background:#062a33}
 .pA{grid-column:1;padding-right:.7em;border-radius:0 0 0 0}
 .pB{grid-column:5;flex-direction:row-reverse;padding-left:.7em;border-radius:.3em .3em 0 0}
 .kit{flex:0 0 .45em;align-self:stretch;background:#5d7780}
@@ -61,10 +61,10 @@ body:has(.isComplete[style*="opacity: 1"]) .isMatchStarted{opacity:0!important}
 .ball{border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 16%,#ff9a3c 45%,#d65f00 100%);box-shadow:0 0 0 .12em rgba(0,0,0,.3)}
 .win{border-radius:50%;background:#d7ff3a}
 .win::after{content:"";width:.36em;height:.66em;margin-top:-.14em;border:solid #062a33;border-width:0 .17em .17em 0;transform:rotate(45deg)}
-.pt{grid-row:3;display:flex;align-items:center;justify-content:center;background:#fff;color:#062a33;font-size:2.3em;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.pt{grid-row:2;display:flex;align-items:center;justify-content:center;background:#fff;color:#062a33;font-size:2.3em;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
 .pt.ptA{grid-column:2;border-radius:.13em 0 0 0}.pt.ptB{grid-column:4;border-radius:0 .13em 0 0}
-.colon{grid-column:3;grid-row:3;display:flex;align-items:center;justify-content:center;background:#fff;color:#8fb0b8;font-size:1.8em;font-weight:800;padding-bottom:.12em}
-.sub{grid-row:4;display:flex;align-items:center;gap:.35em;padding:0 .7em;background:#0b3d48}
+.colon{grid-column:3;grid-row:2;display:flex;align-items:center;justify-content:center;background:#fff;color:#8fb0b8;font-size:1.8em;font-weight:800;padding-bottom:.12em}
+.sub{grid-row:3;display:flex;align-items:center;gap:.35em;padding:0 .7em;background:#0b3d48}
 .sA{grid-column:1;border-radius:0 0 0 .3em}
 .sB{grid-column:5;flex-direction:row-reverse;border-radius:0 0 .3em 0}
 .marks{display:flex;align-items:center;gap:.3em}
@@ -80,18 +80,18 @@ body:has(.isComplete[style*="opacity: 1"]) .isMatchStarted{opacity:0!important}
 .sB .gw{margin-left:0;margin-right:auto;flex-direction:row-reverse}
 .gw i{font-style:normal;font-size:1em;letter-spacing:.1em;color:#a9cbd2}
 .gn{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;height:1.55em;border-radius:.2em;background:#d7ff3a;color:#062a33;font-size:1.15em;font-variant-numeric:tabular-nums}
-.mid{grid-column:2 / span 3;grid-row:4;width:auto;height:2.2em;background:#062a33}
+.mid{grid-column:2 / span 3;grid-row:3;width:auto;height:2.2em;background:#062a33}
 .mid>*{font-size:1em;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .gtag{color:#fff}
 .fin{background:#062a33;color:#d7ff3a;letter-spacing:.14em}
 /* states sit on the score box, centred on it */
-.pstate{grid-column:2 / span 3;grid-row:2;width:100%;height:1.9em;z-index:2}
-.pstate>*{border-radius:.3em .3em 0 0;font-size:1em;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.pstate{grid-column:2 / span 3;grid-row:5;width:100%;height:1.9em;z-index:2}
+.pstate>*{border-radius:0 0 .3em .3em;font-size:1em;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .st-warm,.st-break{background:#0b3d48;color:#e9f6f8}
 .st-gp{background:#ff9a3c;color:#111}
 .st-mp{background:#e3262f;color:#fff}
 /* under the score box: the format, then the finished games, in one attached strip */
-.strip{grid-column:2 / span 3;grid-row:5;justify-self:center;display:flex;align-items:center;justify-content:center;gap:.9em;min-width:100%;height:2em;padding:0 .8em;border-radius:0 0 .3em .3em;background:#e9f2f4;color:#0b3d48;font-weight:800;text-transform:uppercase;white-space:nowrap}
+.strip{grid-column:2 / span 3;grid-row:4;justify-self:center;display:flex;align-items:center;justify-content:center;gap:.9em;min-width:100%;height:2em;padding:0 .8em;border-radius:0 0 .3em .3em;background:#e9f2f4;color:#0b3d48;font-weight:800;text-transform:uppercase;white-space:nowrap}
 .strip .bo{letter-spacing:.08em}
 .strip:has(.won[style*="opacity: 1"]) .bo{padding-right:.9em;border-right:1px solid #bcd2d7;color:#557f89}
 .hist{display:flex;align-items:center;gap:.9em}
@@ -105,10 +105,10 @@ body:has(.isComplete[style*="opacity: 1"]) .isMatchStarted{opacity:0!important}
 .hcol:not(:has(.won[style*="opacity: 1"])){position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap;padding:0!important;margin:0!important;border:0!important}
 /* final: games won take the score box; the loser's side steps back */
 .board:has(.isComplete[style*="opacity: 1"]) .pt{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important}
-.board:has(.isComplete[style*="opacity: 1"]) .gw{grid-row:3;align-self:stretch;justify-content:center;margin:0;background:#fff;color:#062a33}
+.board:has(.isComplete[style*="opacity: 1"]) .gw{grid-row:2;align-self:stretch;justify-content:center;margin:0;background:#fff;color:#062a33}
 .board:has(.isComplete[style*="opacity: 1"]) .gw i{display:none}
 .board:has(.isComplete[style*="opacity: 1"]) .sub{display:contents}
-.board:has(.isComplete[style*="opacity: 1"]) .marks{grid-row:4;align-self:center;padding:0 .7em;height:2.2em;background:#0b3d48}
+.board:has(.isComplete[style*="opacity: 1"]) .marks{grid-row:3;align-self:center;padding:0 .7em;height:2.2em;background:#0b3d48}
 .board:has(.isComplete[style*="opacity: 1"]) .sA .marks{grid-column:1;border-radius:0 0 0 .3em}
 .board:has(.isComplete[style*="opacity: 1"]) .sB .marks{grid-column:5;border-radius:0 0 .3em 0;justify-content:flex-start}
 .board:has(.isComplete[style*="opacity: 1"]) .sA .gw{grid-column:2}

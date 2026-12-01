@@ -120,6 +120,13 @@ bindings where the runtime exposes them; anything not yet exposed is called out 
 `description` and `runtimeSupport`. Conditional `is*` states (serve, game/match point, timeouts,
 cards, between games) are present and hidden by default so the production scoreboard can show them.
 
+Lower thirds are laid out at the top-left of the transparent page, 24px in from the top and left
+(owner rule 2026-12-01, replacing the earlier bottom-third rule), so the streamer can drag the
+browser source to the bottom of the stream and zooming grows the board from the top-left instead of
+pushing it off the page. Nothing anchors a lower third to the bottom, right or centre of the viewport,
+and pop-ups drop below the board or use an existing row rather than sit above it
+(`tools/lower-third-placement.test.mjs`). Corner, full-screen and courtside placements are unchanged.
+
 The gallery is curated: at most 10 active templates per sport per placement
 (`tools/curation.test.mjs`). The earlier table-tennis-derived overlays for other sports, the
 original `sport-*.html` generic overlays and surplus table tennis variants are retired, not

@@ -7,7 +7,7 @@
   <style>
     * { box-sizing: border-box; }
     html, body { margin: 0; background: transparent; }
-    body { padding: 24px 50px 28px; font-family: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", Arial, sans-serif; }
+    body { padding: 24px 24px 28px; font-family: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", Arial, sans-serif; }
     .osb { position: relative; display: grid; grid-template-columns: 1fr 320px 1fr; width: 1180px; height: 116px; color: #fff; background: #08090b; border-top: 4px solid #e8ff3a; filter: drop-shadow(0 8px 18px #000a); }
     .team { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) 132px; min-width: 0; }
     .team.B { grid-template-columns: 132px minmax(0, 1fr); }
@@ -64,8 +64,8 @@
     .fin { z-index: 2; background: #15171b; color: #fff; }
     .fin-ot { color: #e8ff3a; }
     .fin-ot { font-size: 17px; font-weight: 700; letter-spacing: 3px; margin-top: 3px; }
-    .ev { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); display: flex; gap: 12px; padding: 6px 16px 4px; background: #e8ff3a; color: #08090b; font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
-    .wrap { padding-top: 30px; }
+    .ev { position: absolute; left: 50%; top: 100%; transform: translateX(-50%); display: flex; gap: 12px; padding: 6px 16px 4px; background: #e8ff3a; color: #08090b; font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
+    .wrap { padding-bottom: 30px; }
     .half-t { display: none; }
     .osb:has(.isGame2Started[style*="opacity: 1"]):not(:has(.isGame3Started[style*="opacity: 1"])) .brk .end-t { display: none; }
     .osb:has(.isGame2Started[style*="opacity: 1"]):not(:has(.isGame3Started[style*="opacity: 1"])) .brk .half-t { display: block; }

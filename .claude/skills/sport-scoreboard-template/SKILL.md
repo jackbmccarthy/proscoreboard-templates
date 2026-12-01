@@ -148,6 +148,17 @@ red: after). Its `--ledger` result (`layout-stability.json`, bound to the conten
 
 1. Write `templates/html-replications/starter-<sport>-<placement>-<slug>.html` (full document,
    embedded `<style>`, no scripts). The `starter-` prefix makes the app save a private copy on import.
+   **Lower thirds sit at the top-left of the page** (Jack, 2026-12-01, replacing the bottom-third
+   rule): lay the board out 24px from the top and left of the transparent page (a fixed stage or
+   board at `top:24px;left:24px`, or `body { padding: 24px ... }`) and never anchor it to the
+   bottom, right or centre of the viewport (no `bottom:`, `translateX(-50%)`, `margin:auto`, flex
+   end/centre page alignment or `vh` offsets). The streamer drags the browser source to the bottom
+   of the stream, and zooming must grow the board from the top-left. Pop-ups and tab rows such as
+   game/match point drop below the board or use an existing row, never sit above it or leave a
+   reserved gap at its top. Keep it no taller than a third of 1920x1080.
+   `tools/lower-third-placement.test.mjs` checks the anchors; the server's
+   `scripts/qa/template-transparency.mjs` measures the rendered box. Corner, full-screen and
+   courtside placements are unchanged.
    **Transparent page backdrop (owner rule, 2026-11-18).** The output is composited over live video,
    so everything behind the scoreboard is transparent, for every placement including full-screen:
    `html`, `:root`, `body`, `main` used as a page wrapper, and any stage/canvas that covers the
