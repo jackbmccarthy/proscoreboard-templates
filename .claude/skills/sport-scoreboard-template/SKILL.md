@@ -148,17 +148,21 @@ red: after). Its `--ledger` result (`layout-stability.json`, bound to the conten
 
 1. Write `templates/html-replications/starter-<sport>-<placement>-<slug>.html` (full document,
    embedded `<style>`, no scripts). The `starter-` prefix makes the app save a private copy on import.
-   **Lower thirds sit at the top-left of the page** (Jack, 2026-12-01, replacing the bottom-third
-   rule): lay the board out 24px from the top and left of the transparent page (a fixed stage or
-   board at `top:24px;left:24px`, or `body { padding: 24px ... }`) and never anchor it to the
-   bottom, right or centre of the viewport (no `bottom:`, `translateX(-50%)`, `margin:auto`, flex
-   end/centre page alignment or `vh` offsets). The streamer drags the browser source to the bottom
-   of the stream, and zooming must grow the board from the top-left. Pop-ups and tab rows such as
-   game/match point drop below the board or use an existing row, never sit above it or leave a
-   reserved gap at its top. Keep it no taller than a third of 1920x1080.
-   `tools/lower-third-placement.test.mjs` checks the anchors; the server's
-   `scripts/qa/template-transparency.mjs` measures the rendered box. Corner, full-screen and
-   courtside placements are unchanged.
+   **Lower thirds and corners sit at the top-left of the page** (Jack, 2026-12-01, replacing the
+   bottom-third rule): lay the board out 24px from the top and left of the transparent page (a fixed
+   stage or board at `top:24px;left:24px`, or `body { padding: 24px ... }`) and never anchor it to
+   the bottom, right or centre of the viewport (no `bottom:`, `translateX(-50%)`, `margin:auto`, flex
+   end/centre page alignment or `vh` offsets). The streamer drags the browser source into place, and
+   zooming must grow the board from the top-left. **In every state**: "wherever the highest
+   conditional or non-conditional component is ... all of that [must] still fit within the main
+   screen, plus some padding." The highest and leftmost painted element, pop-ups included, starts at
+   least 24px from the top and left and stays inside the frame at 150% zoom. Pop-ups and tab rows
+   drop below the board, overlay it or use an existing row, or the board reserves their space so
+   the base board starts lower; they never push or resize the board and never leave an empty gap at
+   its top. Keep a lower third no taller than a third of 1920x1080 and a corner within 60% of it.
+   `tools/top-left-placement.test.mjs` checks anchors and renders each conditional; the server's
+   `scripts/qa/template-transparency.mjs` checks the union through the real runtime. Full-screen and
+   courtside placements fill or centre on the frame and are unchanged.
    **Transparent page backdrop (owner rule, 2026-11-18).** The output is composited over live video,
    so everything behind the scoreboard is transparent, for every placement including full-screen:
    `html`, `:root`, `body`, `main` used as a page wrapper, and any stage/canvas that covers the
