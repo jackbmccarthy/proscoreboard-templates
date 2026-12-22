@@ -403,3 +403,10 @@ test('event designs never pick a group by position, so an event with fewer group
     if (layer.type === 'groupTable') assert.ok(['all', 'featured'].includes(layer.groupSelection), `${document.id}: ${layer.id}`);
   }
 });
+
+test('event logo boxes stay small enough not to upscale a logo, and draw cards carry no live stage', () => {
+  for (const document of eventDocuments) {
+    for (const layer of document.layers) if (layer.component === 'tournamentLogo') assert.ok(Math.max(layer.width, layer.height) <= 220, `${document.id}: ${layer.id}`);
+    if (/^starter-event-(draw-|pools-)/.test(document.id)) assert.ok(document.layers.every((layer) => layer.field !== 'stageLabel'), document.id);
+  }
+});

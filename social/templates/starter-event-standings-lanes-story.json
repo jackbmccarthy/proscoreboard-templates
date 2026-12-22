@@ -95,40 +95,40 @@
       "y": 236
     },
     {
-      "align": "left",
-      "color": "#2fbf6a",
-      "fill": "#2fbf6a",
-      "fontFamily": "Arial, sans-serif",
-      "fontSize": 34,
-      "fontWeight": "800",
-      "height": 40,
+      "align": "center",
+      "color": "#ffffff",
+      "fill": "#ffffff",
+      "fontFamily": "Verdana, sans-serif",
+      "fontSize": 96,
+      "fontWeight": "900",
+      "height": 112,
       "id": "board-label",
-      "letterSpacing": 7,
+      "letterSpacing": 1,
       "opacity": 1,
       "rotation": 0,
       "text": "STANDINGS",
       "type": "text",
-      "width": 444,
+      "width": 912,
       "x": 84,
-      "y": 421
+      "y": 514
     },
     {
-      "align": "right",
-      "color": "#bff2d3",
+      "align": "center",
+      "color": "#2fbf6a",
       "field": "eventStatus",
-      "fill": "#bff2d3",
+      "fill": "#2fbf6a",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 34,
       "fontWeight": "700",
-      "height": 40,
+      "height": 44,
       "id": "board-line",
-      "letterSpacing": 3,
+      "letterSpacing": 4,
       "opacity": 1,
       "rotation": 0,
       "type": "boundText",
-      "width": 444,
-      "x": 552,
-      "y": 421
+      "width": 912,
+      "x": 84,
+      "y": 626
     },
     {
       "align": "left",
@@ -137,7 +137,7 @@
       "fontFamily": "Arial, sans-serif",
       "fontSize": 48,
       "fontWeight": "800",
-      "height": 1227,
+      "height": 900,
       "id": "board-panel",
       "letterSpacing": 0,
       "opacity": 0.7,
@@ -145,7 +145,7 @@
       "type": "shape",
       "width": 968,
       "x": 56,
-      "y": 477
+      "y": 722
     },
     {
       "align": "center",
@@ -155,7 +155,7 @@
       "fontSize": 48,
       "fontWeight": "800",
       "groupSelection": "all",
-      "height": 1185,
+      "height": 860,
       "id": "group-table",
       "letterSpacing": 0,
       "opacity": 1,
@@ -164,7 +164,7 @@
       "type": "groupTable",
       "width": 912,
       "x": 84,
-      "y": 505
+      "y": 742
     }
   ],
   "name": "Standings lanes (story)",

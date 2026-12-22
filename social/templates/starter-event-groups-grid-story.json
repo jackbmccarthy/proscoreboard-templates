@@ -95,40 +95,40 @@
       "y": 236
     },
     {
-      "align": "left",
-      "color": "#12c2c9",
-      "fill": "#12c2c9",
-      "fontFamily": "Arial, sans-serif",
-      "fontSize": 34,
-      "fontWeight": "800",
-      "height": 40,
+      "align": "center",
+      "color": "#ffffff",
+      "fill": "#ffffff",
+      "fontFamily": "Trebuchet MS, sans-serif",
+      "fontSize": 96,
+      "fontWeight": "900",
+      "height": 112,
       "id": "board-label",
-      "letterSpacing": 7,
+      "letterSpacing": 1,
       "opacity": 1,
       "rotation": 0,
       "text": "GROUP STAGE",
       "type": "text",
-      "width": 444,
+      "width": 912,
       "x": 84,
-      "y": 421
+      "y": 482
     },
     {
-      "align": "right",
-      "color": "#b8fbff",
+      "align": "center",
+      "color": "#12c2c9",
       "field": "stageLabel",
-      "fill": "#b8fbff",
+      "fill": "#12c2c9",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 34,
       "fontWeight": "700",
-      "height": 40,
+      "height": 44,
       "id": "board-line",
-      "letterSpacing": 3,
+      "letterSpacing": 4,
       "opacity": 1,
       "rotation": 0,
       "type": "boundText",
-      "width": 444,
-      "x": 552,
-      "y": 421
+      "width": 912,
+      "x": 84,
+      "y": 594
     },
     {
       "align": "left",
@@ -137,7 +137,7 @@
       "fontFamily": "Arial, sans-serif",
       "fontSize": 48,
       "fontWeight": "800",
-      "height": 1171,
+      "height": 900,
       "id": "board-panel",
       "letterSpacing": 0,
       "opacity": 0.74,
@@ -145,7 +145,7 @@
       "type": "shape",
       "width": 968,
       "x": 56,
-      "y": 477
+      "y": 690
     },
     {
       "align": "center",
@@ -155,7 +155,7 @@
       "fontSize": 48,
       "fontWeight": "800",
       "groupSelection": "all",
-      "height": 1129,
+      "height": 860,
       "id": "group-table",
       "letterSpacing": 0,
       "opacity": 1,
@@ -164,7 +164,7 @@
       "type": "groupTable",
       "width": 912,
       "x": 84,
-      "y": 505
+      "y": 710
     },
     {
       "align": "center",
@@ -172,7 +172,7 @@
       "field": "eventStatus",
       "fill": "#b8fbff",
       "fontFamily": "Arial, sans-serif",
-      "fontSize": 26,
+      "fontSize": 28,
       "fontWeight": "700",
       "height": 38,
       "id": "footer",
@@ -182,7 +182,7 @@
       "type": "boundText",
       "width": 912,
       "x": 84,
-      "y": 1648
+      "y": 1608
     }
   ],
   "name": "Groups A to D (story)",

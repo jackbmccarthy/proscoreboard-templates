@@ -95,40 +95,40 @@
       "y": 236
     },
     {
-      "align": "left",
-      "color": "#f5c84c",
-      "fill": "#f5c84c",
+      "align": "center",
+      "color": "#ffffff",
+      "fill": "#ffffff",
       "fontFamily": "Arial, sans-serif",
-      "fontSize": 34,
-      "fontWeight": "800",
-      "height": 40,
+      "fontSize": 96,
+      "fontWeight": "900",
+      "height": 112,
       "id": "board-label",
-      "letterSpacing": 7,
+      "letterSpacing": 1,
       "opacity": 1,
       "rotation": 0,
       "text": "BRACKET",
       "type": "text",
-      "width": 444,
+      "width": 912,
       "x": 84,
-      "y": 421
+      "y": 534
     },
     {
-      "align": "right",
-      "color": "#d5d9e0",
+      "align": "center",
+      "color": "#f5c84c",
       "field": "eventStatus",
-      "fill": "#d5d9e0",
+      "fill": "#f5c84c",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 34,
       "fontWeight": "700",
-      "height": 40,
+      "height": 44,
       "id": "board-line",
-      "letterSpacing": 3,
+      "letterSpacing": 4,
       "opacity": 1,
       "rotation": 0,
       "type": "boundText",
-      "width": 444,
-      "x": 552,
-      "y": 421
+      "width": 912,
+      "x": 84,
+      "y": 646
     },
     {
       "align": "left",
@@ -137,7 +137,7 @@
       "fontFamily": "Arial, sans-serif",
       "fontSize": 48,
       "fontWeight": "800",
-      "height": 1227,
+      "height": 860,
       "id": "board-panel",
       "letterSpacing": 0,
       "opacity": 0.66,
@@ -145,7 +145,7 @@
       "type": "shape",
       "width": 968,
       "x": 56,
-      "y": 477
+      "y": 742
     },
     {
       "align": "center",
@@ -155,7 +155,7 @@
       "fontFamily": "Arial, sans-serif",
       "fontSize": 48,
       "fontWeight": "800",
-      "height": 1185,
+      "height": 820,
       "id": "bracket",
       "letterSpacing": 0,
       "opacity": 1,
@@ -164,7 +164,7 @@
       "type": "bracket",
       "width": 912,
       "x": 84,
-      "y": 505
+      "y": 762
     }
   ],
   "name": "Bracket results (story)",

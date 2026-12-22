@@ -78,40 +78,40 @@
       "y": 236
     },
     {
-      "align": "left",
-      "color": "#2b5bd7",
-      "fill": "#2b5bd7",
+      "align": "center",
+      "color": "#1b2a44",
+      "fill": "#1b2a44",
       "fontFamily": "Arial, sans-serif",
-      "fontSize": 34,
-      "fontWeight": "800",
-      "height": 40,
+      "fontSize": 96,
+      "fontWeight": "900",
+      "height": 112,
       "id": "board-label",
-      "letterSpacing": 7,
+      "letterSpacing": 1,
       "opacity": 1,
       "rotation": 0,
       "text": "STANDINGS",
       "type": "text",
-      "width": 444,
+      "width": 912,
       "x": 84,
-      "y": 421
+      "y": 482
     },
     {
-      "align": "right",
-      "color": "#4a5a78",
+      "align": "center",
+      "color": "#2b5bd7",
       "field": "groupName",
-      "fill": "#4a5a78",
+      "fill": "#2b5bd7",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 34,
       "fontWeight": "700",
-      "height": 40,
+      "height": 44,
       "id": "board-line",
-      "letterSpacing": 3,
+      "letterSpacing": 4,
       "opacity": 1,
       "rotation": 0,
       "type": "boundText",
-      "width": 444,
-      "x": 552,
-      "y": 421
+      "width": 912,
+      "x": 84,
+      "y": 594
     },
     {
       "align": "left",
@@ -120,7 +120,7 @@
       "fontFamily": "Arial, sans-serif",
       "fontSize": 48,
       "fontWeight": "800",
-      "height": 1171,
+      "height": 900,
       "id": "board-panel",
       "letterSpacing": 0,
       "opacity": 0.78,
@@ -128,7 +128,7 @@
       "type": "shape",
       "width": 968,
       "x": 56,
-      "y": 477
+      "y": 690
     },
     {
       "align": "center",
@@ -138,7 +138,7 @@
       "fontSize": 48,
       "fontWeight": "800",
       "groupSelection": "featured",
-      "height": 1129,
+      "height": 860,
       "id": "group-table",
       "letterSpacing": 0,
       "opacity": 1,
@@ -147,7 +147,7 @@
       "type": "groupTable",
       "width": 912,
       "x": 84,
-      "y": 505
+      "y": 710
     },
     {
       "align": "center",
@@ -155,7 +155,7 @@
       "field": "stageLabel",
       "fill": "#4a5a78",
       "fontFamily": "Arial, sans-serif",
-      "fontSize": 26,
+      "fontSize": 28,
       "fontWeight": "700",
       "height": 38,
       "id": "footer",
@@ -165,7 +165,7 @@
       "type": "boundText",
       "width": 912,
       "x": 84,
-      "y": 1648
+      "y": 1608
     }
   ],
   "name": "Group table clean (story)",
