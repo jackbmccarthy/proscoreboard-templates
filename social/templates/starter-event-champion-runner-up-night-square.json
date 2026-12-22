@@ -65,7 +65,7 @@
       "fontFamily": "Georgia, serif",
       "fontSize": 54,
       "fontWeight": "900",
-      "height": 119,
+      "height": 62,
       "id": "event-name",
       "letterSpacing": 0,
       "opacity": 1,
@@ -73,7 +73,7 @@
       "type": "boundText",
       "width": 776,
       "x": 76,
-      "y": 141
+      "y": 148
     },
     {
       "align": "right",
@@ -109,7 +109,7 @@
       "type": "shape",
       "width": 928,
       "x": 76,
-      "y": 325
+      "y": 328
     },
     {
       "align": "left",
@@ -126,7 +126,7 @@
       "type": "shape",
       "width": 16,
       "x": 76,
-      "y": 325
+      "y": 328
     },
     {
       "align": "left",
@@ -140,11 +140,11 @@
       "letterSpacing": 8,
       "opacity": 1,
       "rotation": 0,
-      "text": "WINNER",
+      "text": "CHAMPION",
       "type": "text",
       "width": 828,
       "x": 132,
-      "y": 369
+      "y": 372
     },
     {
       "align": "left",
@@ -162,7 +162,7 @@
       "type": "boundText",
       "width": 828,
       "x": 132,
-      "y": 425
+      "y": 428
     },
     {
       "align": "left",
@@ -179,7 +179,7 @@
       "type": "shape",
       "width": 928,
       "x": 76,
-      "y": 683
+      "y": 686
     },
     {
       "align": "left",
@@ -193,11 +193,11 @@
       "letterSpacing": 6,
       "opacity": 1,
       "rotation": 0,
-      "text": "FINALIST",
+      "text": "RUNNER-UP",
       "type": "text",
       "width": 828,
       "x": 132,
-      "y": 719
+      "y": 722
     },
     {
       "align": "left",
@@ -215,12 +215,11 @@
       "type": "boundText",
       "width": 828,
       "x": 132,
-      "y": 765
+      "y": 768
     },
     {
       "align": "center",
       "color": "#d9c8ff",
-      "field": "stageLabel",
       "fill": "#d9c8ff",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 28,
@@ -230,7 +229,8 @@
       "letterSpacing": 5,
       "opacity": 1,
       "rotation": 0,
-      "type": "boundText",
+      "text": "FINAL RESULT",
+      "type": "text",
       "width": 928,
       "x": 76,
       "y": 1004

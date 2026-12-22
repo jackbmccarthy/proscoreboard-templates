@@ -380,3 +380,20 @@ test('manifest dataTypes and dataNeeds are validated against the document', asyn
     await assert.rejects(buildSocialCatalog({ root, check: false }));
   }
 });
+
+test('event designs keep text boxes apart, champion cards carry no live stage or status, and wording is consistent', () => {
+  const words = (document) => document.layers.filter((layer) => layer.type === 'text' || layer.type === 'boundText');
+  for (const document of eventDocuments) {
+    const list = words(document);
+    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+      const [p, q] = [list[i], list[j]];
+      assert.ok(!(p.x < q.x + q.width && q.x < p.x + p.width && p.y < q.y + q.height && q.y < p.y + p.height), `${document.id}: ${p.id} overlaps ${q.id}`);
+    }
+    // Small bound text never uses the condensed display face.
+    for (const layer of list) if (layer.type === 'boundText' && layer.fontSize < 60) assert.notEqual(layer.fontFamily, 'Impact, sans-serif', `${document.id}: ${layer.id}`);
+    if (/^starter-event-(champion|podium|recap)-/.test(document.id)) {
+      assert.ok(document.layers.every((layer) => !['stageLabel', 'eventStatus'].includes(layer.field)), `${document.id} shows no stage or status`);
+    }
+    assert.ok(list.every((layer) => !/FINALIST|SILVER/.test(layer.text ?? '')), `${document.id} says runner-up`);
+  }
+});

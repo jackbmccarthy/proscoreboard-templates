@@ -62,10 +62,10 @@
       "color": "#ffffff",
       "field": "competitionName",
       "fill": "#ffffff",
-      "fontFamily": "Impact, sans-serif",
+      "fontFamily": "Arial, sans-serif",
       "fontSize": 50,
       "fontWeight": "900",
-      "height": 110,
+      "height": 57,
       "id": "event-name",
       "letterSpacing": 0,
       "opacity": 1,
@@ -73,7 +73,7 @@
       "type": "boundText",
       "width": 1284,
       "x": 88,
-      "y": 135
+      "y": 141
     },
     {
       "align": "right",
@@ -151,7 +151,7 @@
       "color": "#ffffff",
       "field": "championName",
       "fill": "#ffffff",
-      "fontFamily": "Impact, sans-serif",
+      "fontFamily": "Arial, sans-serif",
       "fontSize": 96,
       "fontWeight": "900",
       "height": 230,
@@ -220,7 +220,6 @@
     {
       "align": "left",
       "color": "#ffb3aa",
-      "field": "eventStatus",
       "fill": "#ffb3aa",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 26,
@@ -230,7 +229,8 @@
       "letterSpacing": 5,
       "opacity": 1,
       "rotation": 0,
-      "type": "boundText",
+      "text": "CHAMPIONS",
+      "type": "text",
       "width": 1424,
       "x": 88,
       "y": 842

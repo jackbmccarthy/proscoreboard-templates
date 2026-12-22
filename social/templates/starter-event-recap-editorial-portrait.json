@@ -82,7 +82,7 @@
       "fontFamily": "Arial, sans-serif",
       "fontSize": 50,
       "fontWeight": "900",
-      "height": 110,
+      "height": 57,
       "id": "event-name",
       "letterSpacing": 0,
       "opacity": 1,
@@ -90,7 +90,7 @@
       "type": "boundText",
       "width": 768,
       "x": 80,
-      "y": 153
+      "y": 160
     },
     {
       "align": "right",
@@ -126,7 +126,7 @@
       "type": "shape",
       "width": 16,
       "x": 80,
-      "y": 517
+      "y": 520
     },
     {
       "align": "left",
@@ -144,7 +144,7 @@
       "type": "text",
       "width": 876,
       "x": 124,
-      "y": 517
+      "y": 520
     },
     {
       "align": "left",
@@ -162,7 +162,7 @@
       "type": "boundText",
       "width": 876,
       "x": 124,
-      "y": 569
+      "y": 572
     },
     {
       "align": "left",
@@ -180,7 +180,7 @@
       "type": "text",
       "width": 876,
       "x": 124,
-      "y": 826
+      "y": 829
     },
     {
       "align": "left",
@@ -198,12 +198,11 @@
       "type": "boundText",
       "width": 876,
       "x": 124,
-      "y": 868
+      "y": 871
     },
     {
       "align": "left",
       "color": "#d5d9e0",
-      "field": "stageLabel",
       "fill": "#d5d9e0",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 28,
@@ -213,7 +212,8 @@
       "letterSpacing": 5,
       "opacity": 1,
       "rotation": 0,
-      "type": "boundText",
+      "text": "RESULTS",
+      "type": "text",
       "width": 920,
       "x": 80,
       "y": 1266

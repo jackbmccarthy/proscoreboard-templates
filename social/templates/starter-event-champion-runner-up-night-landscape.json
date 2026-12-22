@@ -65,7 +65,7 @@
       "fontFamily": "Georgia, serif",
       "fontSize": 50,
       "fontWeight": "900",
-      "height": 110,
+      "height": 57,
       "id": "event-name",
       "letterSpacing": 0,
       "opacity": 1,
@@ -73,7 +73,7 @@
       "type": "boundText",
       "width": 1284,
       "x": 88,
-      "y": 135
+      "y": 141
     },
     {
       "align": "right",
@@ -140,7 +140,7 @@
       "letterSpacing": 8,
       "opacity": 1,
       "rotation": 0,
-      "text": "WINNER",
+      "text": "CHAMPION",
       "type": "text",
       "width": 770,
       "x": 140,
@@ -193,7 +193,7 @@
       "letterSpacing": 6,
       "opacity": 1,
       "rotation": 0,
-      "text": "FINALIST",
+      "text": "RUNNER-UP",
       "type": "text",
       "width": 458,
       "x": 1024,
@@ -220,7 +220,6 @@
     {
       "align": "left",
       "color": "#d9c8ff",
-      "field": "stageLabel",
       "fill": "#d9c8ff",
       "fontFamily": "Arial, sans-serif",
       "fontSize": 26,
@@ -230,7 +229,8 @@
       "letterSpacing": 5,
       "opacity": 1,
       "rotation": 0,
-      "type": "boundText",
+      "text": "FINAL RESULT",
+      "type": "text",
       "width": 1424,
       "x": 88,
       "y": 842
