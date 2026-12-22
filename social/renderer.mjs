@@ -109,15 +109,76 @@ export function getWrappedLines(context, value, maxWidth) {
   }
   return lines;
 }
+/** Text fitting bounds, shared with the application's server raster (server/socialPublishing/render.ts). */
+export const TEXT_SHRINK_FLOOR = 0.6;
+export const TEXT_MIN_SQUEEZE = 0.75;
+/**
+ * The lines and font size a text layer is drawn with (2026-12-22, matching the server raster). Words and explicit
+ * newlines wrap to the layer's width; many lines shrink to the layer's height; a line still wider than the layer (a long
+ * hyphenated surname) shrinks the font down to a floor (60% of the design size, never under 12), is then squeezed when
+ * drawn (to 75% at most), and only past that is cut with an ellipsis. A box holding too few lines shrinks to the floor
+ * before dropping a line; past that, the last line shown ends with an ellipsis. `measure(value, fontSize)` gives a
+ * line's drawn width, letter spacing included.
+ */
+export function fitTextLines(layer, text, measure) {
+  let fontSize = layer.fontSize;
+  const wrap = () => {
+    const lines = [];
+    for (const paragraph of String(text).split('\n')) {
+      const words = paragraph.split(/\s+/).filter(Boolean);
+      if (!words.length) { lines.push(''); continue; }
+      let current = words[0];
+      for (const word of words.slice(1)) { const candidate = `${current} ${word}`; if (measure(candidate, fontSize) <= layer.width) current = candidate; else { lines.push(current); current = word; } }
+      lines.push(current);
+    }
+    return lines;
+  };
+  let lines = wrap();
+  if (lines.length > 1 && layer.height >= layer.fontSize * 1.5) { fontSize = Math.min(layer.fontSize, layer.height / (lines.length * 1.08)); lines = wrap(); }
+  const floor = Math.max(12, Math.round(layer.fontSize * TEXT_SHRINK_FLOOR));
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const widest = Math.max(0, ...lines.map((line) => measure(line, fontSize)));
+    if (widest <= layer.width || fontSize <= floor) break;
+    fontSize = Math.max(floor, Math.floor(fontSize * layer.width / widest));
+    lines = wrap();
+  }
+  for (let attempt = 0; attempt < 4 && lines.length > Math.max(1, Math.floor(layer.height / (fontSize * 1.08))) && fontSize > floor; attempt++) {
+    fontSize = Math.max(floor, Math.floor(layer.height / (lines.length * 1.08)));
+    lines = wrap();
+  }
+  const visible = Math.max(1, Math.floor(layer.height / (fontSize * 1.08)));
+  if (lines.length > visible) lines = [...lines.slice(0, visible - 1), `${lines.slice(visible - 1).join(' ')}\u0000`];
+  const limit = layer.width / TEXT_MIN_SQUEEZE;
+  lines = lines.map((raw) => {
+    const overflowing = raw.endsWith('\u0000'), line = overflowing ? raw.slice(0, -1) : raw;
+    if (!overflowing && measure(line, fontSize) <= limit) return line;
+    if (overflowing && measure(`${line}…`, fontSize) <= limit) return `${line}…`;
+    if (measure(line, fontSize) <= limit) return line;
+    const characters = [...line];
+    let kept = characters.length;
+    while (kept > 1 && measure(`${characters.slice(0, kept).join('').trimEnd()}…`, fontSize) > limit) kept--;
+    return `${characters.slice(0, kept).join('').trimEnd()}…`;
+  });
+  return { fontSize, lines };
+}
 function drawTextLayer(context, layer, value) {
   context.beginPath(); context.rect(-layer.width / 2, -layer.height / 2, layer.width, layer.height); context.clip();
   context.fillStyle = layer.color;
-  context.font = `${layer.fontWeight} ${layer.fontSize}px ${layer.fontFamily}`;
   context.textAlign = layer.align; context.textBaseline = 'top';
+  const font = (size) => `${layer.fontWeight} ${size}px ${layer.fontFamily}`;
+  const measure = (line, size) => {
+    context.font = font(size);
+    const characters = [...line];
+    if (layer.letterSpacing <= 0) return context.measureText(line).width;
+    return characters.reduce((sum, c) => sum + context.measureText(c).width, 0) + layer.letterSpacing * Math.max(0, characters.length - 1);
+  };
+  const { fontSize, lines } = fitTextLines(layer, value, measure);
+  context.font = font(fontSize);
   const x = layer.align === 'center' ? 0 : layer.align === 'right' ? layer.width / 2 : -layer.width / 2;
-  const lineHeight = layer.fontSize * 1.08;
-  getWrappedLines(context, value, layer.width).slice(0, Math.max(1, Math.floor(layer.height / lineHeight))).forEach((line, index) => {
+  const lineHeight = fontSize * 1.08;
+  lines.forEach((line, index) => {
     const y = -layer.height / 2 + index * lineHeight;
+    // What is still wider than the layer (at most 1 / TEXT_MIN_SQUEEZE) is squeezed to fit.
     if (layer.letterSpacing <= 0) { context.fillText(line, x, y, layer.width); return; }
     const characters = [...line]; const widths = characters.map((c) => context.measureText(c).width);
     const lineWidth = widths.reduce((sum, width) => sum + width, 0) + layer.letterSpacing * Math.max(0, characters.length - 1);
