@@ -15,5 +15,9 @@ this folder directly.
 - `brief.json` is the generation brief (prompts and rules), kept for provenance. Its
   `master` block asks for 3840×3840; the generator's maximum was 1254×1254.
 
+- `brief-events.json` adds 40 event and tournament backgrounds (`bg-event-*`: champion,
+  finals, semifinals, groups, bracket, standings, announcement, recap, podium, draw), generated
+  the same way at 1254×1254 with `codex exec` and cut to the same six sizes around their focus.
+
 Files are immutable once published: never overwrite or rename one; add a new id instead.
 No text, people, logos or flags appear in any asset.

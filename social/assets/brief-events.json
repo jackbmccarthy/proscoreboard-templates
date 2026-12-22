@@ -1,0 +1,1759 @@
+{
+  "schemaVersion": 1,
+  "title": "ProScoreboard social graphics: event and tournament background brief",
+  "owner": "Jack (ProScoreboard)",
+  "date": "2026-12-21",
+  "audience": "Codex image-generation agent, then the event template builder",
+  "extends": "social/assets/brief.json",
+  "outputRoot": "social/assets",
+  "howToUseThisFile": [
+    "Generate every entry in backgrounds with the image generation tool: ONE square master each, at the tool's largest square size (1254x1254 today; never upscale). Save it as PNG, then convert it to the master path (WebP, quality 85).",
+    "Follow commonRules from social/assets/brief.json and the extra eventRules below, plus the entry's palette, layout and prompt. Palettes and layouts are the ones defined in brief.json.",
+    "Do not generate the derived crops: our crop step cuts square, portrait, story, landscape, feed and cover from the master around the entry's focus point (the largest rectangle of the crop's ratio inside the master, centred on the focus and clamped to the edges, then resized).",
+    "After cropping, add one record per background to social/assets/manifest.json backgrounds, in the existing shape: id, name, palette, layout, mood, tags, description, focus and files (master plus six crops, each with path, width, height and sha256). Keep ids stable; never overwrite a published file.",
+    "Running it non-interactively: codex exec --skip-git-repo-check -s workspace-write -C <scratch dir> \"<prompt> ... copy the generated image to ./out/<id>.png\". The image lands in ~/.codex/generated_images/<session>/ first."
+  ],
+  "eventRules": [
+    "Event and tournament moments only through light, colour, shape and composition: no trophies, medals, cups, podium numbers, brackets with text, flags, crowds, stadiums or equipment.",
+    "No text, letters, numbers, logos, brand marks, emblems or crests anywhere, including on abstract cards, plinths and panels.",
+    "Templates place a tournament logo, the tournament name and tables or brackets on top: keep the core calm enough for white text on dark panels (or dark text on ice-light)."
+  ],
+  "moments": {
+    "champion": "Champion and trophy celebration: the event's winner.",
+    "finals": "Finals night: the final's line-up or the night of finals.",
+    "semifinals": "Semifinals: the last four.",
+    "groups": "Group stage: pools, group members, group tables.",
+    "bracket": "Bracket and knockout: full bracket, road to the final.",
+    "standings": "Standings: results tables.",
+    "announcement": "Tournament announcement: name, logo and event list.",
+    "recap": "Day recap: several results or champions of one day.",
+    "podium": "Podium: champion and runner-up (third place when the data has it).",
+    "draw": "Draw reveal: groups or bracket just drawn."
+  },
+  "master": {
+    "width": 1254,
+    "height": 1254,
+    "format": "webp",
+    "quality": 85,
+    "maxBytes": 2500000
+  },
+  "crops": {
+    "square": {
+      "width": 1080,
+      "height": 1080,
+      "ratio": "1:1"
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1350,
+      "ratio": "4:5"
+    },
+    "story": {
+      "width": 1080,
+      "height": 1920,
+      "ratio": "9:16"
+    },
+    "landscape": {
+      "width": 1600,
+      "height": 900,
+      "ratio": "16:9"
+    },
+    "feed": {
+      "width": 1200,
+      "height": 628,
+      "ratio": "1.91:1"
+    },
+    "cover": {
+      "width": 1640,
+      "height": 630,
+      "ratio": "2.6:1"
+    }
+  },
+  "backgrounds": [
+    {
+      "id": "bg-event-champion-gold-burst",
+      "kind": "background",
+      "name": "Champion gold burst",
+      "palette": "championship-gold",
+      "layout": "spotlight",
+      "mood": "celebration",
+      "moment": "champion",
+      "tags": [
+        "event",
+        "tournament",
+        "champion",
+        "winners",
+        "trophy",
+        "any-sport"
+      ],
+      "description": "Near-black gold with a warm spotlight above centre and fine golden light rays fanning outward.",
+      "prompt": "Near-black warm background, a soft golden spotlight glow just above the exact centre, thin blurred golden light rays fanning outward toward the edges, subtle fine film grain, premium award-night broadcast graphics style, calm smooth glow where a headline will sit.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-champion-gold-burst/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-champion-gold-burst/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-champion-gold-burst/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-champion-gold-burst/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-champion-gold-burst/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-champion-gold-burst/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-champion-gold-burst/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-champion-confetti-night",
+      "kind": "background",
+      "name": "Champion confetti night",
+      "palette": "championship-gold",
+      "layout": "center-calm",
+      "mood": "festive",
+      "moment": "champion",
+      "tags": [
+        "event",
+        "tournament",
+        "champion",
+        "winners",
+        "confetti",
+        "any-sport"
+      ],
+      "description": "Deep warm black with out-of-focus gold confetti and bokeh drifting around a calm centre.",
+      "prompt": "Deep warm black background, out-of-focus golden confetti flakes and round bokeh lights drifting around the outer ring, a calm dark low-detail circular centre, shallow depth of field, celebratory but restrained, premium.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-champion-confetti-night/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-champion-confetti-night/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-champion-confetti-night/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-champion-confetti-night/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-champion-confetti-night/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-champion-confetti-night/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-champion-confetti-night/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-champion-royal-laurel",
+      "kind": "background",
+      "name": "Champion royal glow",
+      "palette": "royal-purple",
+      "layout": "spotlight",
+      "mood": "premium",
+      "moment": "champion",
+      "tags": [
+        "event",
+        "tournament",
+        "champion",
+        "winners",
+        "prestige",
+        "any-sport"
+      ],
+      "description": "Royal purple with a lavender halo above centre and soft concentric light rings.",
+      "prompt": "Rich royal purple background, a soft lavender halo of light above the centre with faint concentric rings of light radiating outward, delicate shimmering particles at the edges, luxurious, calm centre, no objects.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-champion-royal-laurel/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-champion-royal-laurel/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-champion-royal-laurel/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-champion-royal-laurel/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-champion-royal-laurel/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-champion-royal-laurel/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-champion-royal-laurel/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-champion-ribbon-sweep",
+      "kind": "background",
+      "name": "Champion ribbon sweep",
+      "palette": "championship-gold",
+      "layout": "bottom-band",
+      "mood": "celebration",
+      "moment": "champion",
+      "tags": [
+        "event",
+        "tournament",
+        "champion",
+        "winners",
+        "ribbons",
+        "any-sport"
+      ],
+      "description": "Dark gold field with glossy abstract light ribbons sweeping across the upper core and a calm lower half.",
+      "prompt": "Dark bronze-black background, two or three glossy abstract ribbons of golden light sweeping in gentle curves across the upper part of the image, the lower half calm and smooth dark gold gradient, elegant celebration, high-end motion graphics.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-champion-ribbon-sweep/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-finals-stage-beams",
+      "kind": "background",
+      "name": "Finals stage beams",
+      "palette": "royal-purple",
+      "layout": "spotlight",
+      "mood": "premium",
+      "moment": "finals",
+      "tags": [
+        "event",
+        "tournament",
+        "finals",
+        "final",
+        "night",
+        "any-sport"
+      ],
+      "description": "Indigo night with crossing stage beams converging on a calm centre and a faint haze.",
+      "prompt": "Dark indigo night atmosphere, several soft volumetric stage light beams from above converging toward the centre, light haze, purple and blue tones, calm glowing centre pool, grand final atmosphere, no people, no stage structures.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-finals-stage-beams/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-finals-stage-beams/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-finals-stage-beams/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-finals-stage-beams/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-finals-stage-beams/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-finals-stage-beams/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-finals-stage-beams/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-finals-red-arena-glow",
+      "kind": "background",
+      "name": "Finals arena glow",
+      "palette": "arena-red",
+      "layout": "center-calm",
+      "mood": "intense",
+      "moment": "finals",
+      "tags": [
+        "event",
+        "tournament",
+        "finals",
+        "final",
+        "big-match",
+        "any-sport"
+      ],
+      "description": "Crimson darkness with a ring of warm floodlight glow around a calm central circle.",
+      "prompt": "Very dark crimson background, a soft ring of warm red floodlight glow and lens bloom around the outer area, calm deep dark circular centre, subtle smoke texture, intense big-final atmosphere, abstract, no venue details.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-finals-red-arena-glow/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-finals-red-arena-glow/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-finals-red-arena-glow/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-finals-red-arena-glow/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-finals-red-arena-glow/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-finals-red-arena-glow/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-finals-red-arena-glow/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-finals-midnight-flare",
+      "kind": "background",
+      "name": "Finals midnight flare",
+      "palette": "midnight-navy",
+      "layout": "top-band",
+      "mood": "confident",
+      "moment": "finals",
+      "tags": [
+        "event",
+        "tournament",
+        "finals",
+        "final",
+        "night",
+        "any-sport"
+      ],
+      "description": "Midnight navy with calm upper half and horizontal blue lens flares building toward the bottom.",
+      "prompt": "Midnight navy background, the upper half calm smooth gradient, horizontal anamorphic blue lens-flare streaks and soft light bars building toward the lower part of the image, cinematic broadcast look, fine grain.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-finals-midnight-flare/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-finals-midnight-flare/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-finals-midnight-flare/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-finals-midnight-flare/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-finals-midnight-flare/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-finals-midnight-flare/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-finals-midnight-flare/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-finals-gold-versus",
+      "kind": "background",
+      "name": "Finals gold versus",
+      "palette": "championship-gold",
+      "layout": "split-versus",
+      "mood": "rivalry",
+      "moment": "finals",
+      "tags": [
+        "event",
+        "tournament",
+        "finals",
+        "final",
+        "versus",
+        "preview",
+        "any-sport"
+      ],
+      "description": "Two dark halves divided by a bright golden diagonal seam from upper right to lower left.",
+      "prompt": "Dark charcoal background split by one bright glowing golden diagonal light seam running exactly through the centre from upper right to lower left, sparks of light along the seam, calm dark areas on both sides, finals showdown energy, abstract.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-finals-gold-versus/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-finals-gold-versus/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-finals-gold-versus/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-finals-gold-versus/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-finals-gold-versus/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-finals-gold-versus/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-finals-gold-versus/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-semis-four-lights",
+      "kind": "background",
+      "name": "Semifinal four lights",
+      "palette": "midnight-navy",
+      "layout": "center-calm",
+      "mood": "anticipation",
+      "moment": "semifinals",
+      "tags": [
+        "event",
+        "tournament",
+        "semifinals",
+        "semifinal",
+        "last-four",
+        "any-sport"
+      ],
+      "description": "Navy with four soft light pools at the corners of the core around a quiet centre.",
+      "prompt": "Deep navy background, four soft blue-white light pools placed symmetrically around the centre like corners of a square, a calm smooth dark centre between them, gentle haze, anticipation, broadcast style.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-semis-four-lights/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-semis-four-lights/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-semis-four-lights/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-semis-four-lights/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-semis-four-lights/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-semis-four-lights/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-semis-four-lights/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-semis-teal-split",
+      "kind": "background",
+      "name": "Semifinal teal split",
+      "palette": "electric-teal",
+      "layout": "split-versus",
+      "mood": "dynamic",
+      "moment": "semifinals",
+      "tags": [
+        "event",
+        "tournament",
+        "semifinals",
+        "semifinal",
+        "versus",
+        "any-sport"
+      ],
+      "description": "Dark teal with a bright cyan diagonal seam through the centre and calm halves.",
+      "prompt": "Dark teal background split by a bright cyan glowing diagonal seam through the exact centre from upper right to lower left, faint digital light particles along it, calm low-detail halves on both sides, modern live sports energy.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-semis-teal-split/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-semis-teal-split/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-semis-teal-split/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-semis-teal-split/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-semis-teal-split/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-semis-teal-split/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-semis-teal-split/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-semis-red-diagonals",
+      "kind": "background",
+      "name": "Semifinal red diagonals",
+      "palette": "arena-red",
+      "layout": "full-texture",
+      "mood": "intense",
+      "moment": "semifinals",
+      "tags": [
+        "event",
+        "tournament",
+        "semifinals",
+        "semifinal",
+        "stripes",
+        "any-sport"
+      ],
+      "description": "Even texture of soft dark red diagonal bands with no focal point.",
+      "prompt": "Even abstract texture of soft wide diagonal bands in dark red and near-black, subtle gradient sheen on each band, no focal point, uniform across the whole image, intense but low contrast, premium sports graphic texture.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-semis-red-diagonals/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-semis-red-diagonals/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-semis-red-diagonals/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-semis-red-diagonals/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-semis-red-diagonals/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-semis-red-diagonals/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-semis-red-diagonals/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-semis-purple-prism",
+      "kind": "background",
+      "name": "Semifinal purple prism",
+      "palette": "royal-purple",
+      "layout": "top-band",
+      "mood": "premium",
+      "moment": "semifinals",
+      "tags": [
+        "event",
+        "tournament",
+        "semifinals",
+        "semifinal",
+        "prism",
+        "any-sport"
+      ],
+      "description": "Purple with a calm upper half and faceted prism light refractions along the lower core.",
+      "prompt": "Deep purple background, upper half smooth and calm, soft faceted prism refractions and glass-like light shards building along the lower part of the image, violet and lavender highlights, elegant and premium, abstract.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-semis-purple-prism/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-semis-purple-prism/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-semis-purple-prism/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-semis-purple-prism/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-semis-purple-prism/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-semis-purple-prism/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-semis-purple-prism/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-groups-green-grid",
+      "kind": "background",
+      "name": "Group stage green grid",
+      "palette": "court-green",
+      "layout": "table-field",
+      "mood": "fresh",
+      "moment": "groups",
+      "tags": [
+        "event",
+        "tournament",
+        "groups",
+        "group-stage",
+        "table",
+        "any-sport"
+      ],
+      "description": "Even dark green field with a barely visible fine grid, for tables of rows.",
+      "prompt": "Very even dark green background with a barely visible fine square grid of thin lighter green lines, extremely low contrast across the whole image, clean and fresh, suitable for small text tables on top, no focal point.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-groups-green-grid/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-groups-green-grid/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-groups-green-grid/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-groups-green-grid/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-groups-green-grid/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-groups-green-grid/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-groups-green-grid/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-groups-ocean-tiles",
+      "kind": "background",
+      "name": "Group stage ocean tiles",
+      "palette": "ocean-blue",
+      "layout": "full-texture",
+      "mood": "calm",
+      "moment": "groups",
+      "tags": [
+        "event",
+        "tournament",
+        "groups",
+        "group-stage",
+        "tiles",
+        "any-sport"
+      ],
+      "description": "Soft blue mosaic of rounded tiles with subtle depth, evenly spread.",
+      "prompt": "Even abstract texture of soft rounded square tiles in deep ocean blues with very subtle depth and gentle light variation, uniform with no focal point, calm and organised, low contrast.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-groups-ocean-tiles/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-groups-ocean-tiles/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-groups-ocean-tiles/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-groups-ocean-tiles/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-groups-ocean-tiles/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-groups-ocean-tiles/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-groups-ocean-tiles/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-groups-sunset-panels",
+      "kind": "background",
+      "name": "Group stage sunset panels",
+      "palette": "sunset-orange",
+      "layout": "bottom-band",
+      "mood": "warm",
+      "moment": "groups",
+      "tags": [
+        "event",
+        "tournament",
+        "groups",
+        "group-stage",
+        "panels",
+        "any-sport"
+      ],
+      "description": "Warm dark orange with soft overlapping translucent panels at the top and a calm lower half.",
+      "prompt": "Dark warm brown-orange background, soft overlapping translucent rectangular glass panels glowing orange near the top of the image, the lower half calm and smooth, warm weekend tournament energy, abstract.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-groups-sunset-panels/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-groups-sunset-panels/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-groups-sunset-panels/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-groups-sunset-panels/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-groups-sunset-panels/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-groups-sunset-panels/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-groups-sunset-panels/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-groups-teal-quadrants",
+      "kind": "background",
+      "name": "Group stage teal quadrants",
+      "palette": "electric-teal",
+      "layout": "table-field",
+      "mood": "structured",
+      "moment": "groups",
+      "tags": [
+        "event",
+        "tournament",
+        "groups",
+        "group-stage",
+        "quadrants",
+        "any-sport"
+      ],
+      "description": "Very calm dark teal divided into four faint quadrants by thin light lines.",
+      "prompt": "Very calm dark teal background, very faint thin cyan lines dividing the image into four equal quadrants, low contrast, slight digital glow at the far edges only, structured and modern, plenty of calm space for text.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-groups-teal-quadrants/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-groups-teal-quadrants/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-groups-teal-quadrants/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-groups-teal-quadrants/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-groups-teal-quadrants/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-groups-teal-quadrants/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-groups-teal-quadrants/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-bracket-neon-lines",
+      "kind": "background",
+      "name": "Bracket neon lines",
+      "palette": "electric-teal",
+      "layout": "full-texture",
+      "mood": "dynamic",
+      "moment": "bracket",
+      "tags": [
+        "event",
+        "tournament",
+        "bracket",
+        "knockout",
+        "lines",
+        "any-sport"
+      ],
+      "description": "Dark teal with faint abstract stepped light lines that converge toward the centre, evenly spread.",
+      "prompt": "Dark teal background with faint glowing abstract stepped connector lines, right-angled paths converging toward the centre from left and right like an abstract knockout path, very low contrast, evenly spread, modern digital look, no text, no boxes.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-bracket-neon-lines/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-bracket-neon-lines/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-bracket-neon-lines/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-bracket-neon-lines/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-bracket-neon-lines/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-bracket-neon-lines/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-bracket-neon-lines/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-bracket-gold-paths",
+      "kind": "background",
+      "name": "Bracket gold paths",
+      "palette": "championship-gold",
+      "layout": "center-calm",
+      "mood": "aspirational",
+      "moment": "bracket",
+      "tags": [
+        "event",
+        "tournament",
+        "bracket",
+        "knockout",
+        "road-to-final",
+        "any-sport"
+      ],
+      "description": "Near-black with thin golden light paths running in from both sides toward a glowing centre.",
+      "prompt": "Near-black background, thin golden glowing light paths entering from the left and right edges and stepping inward toward a soft warm glow at the centre, abstract road-to-the-final feeling, elegant, calm centre.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-bracket-gold-paths/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-bracket-gold-paths/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-bracket-gold-paths/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-bracket-gold-paths/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-bracket-gold-paths/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-bracket-gold-paths/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-bracket-gold-paths/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-bracket-graphite-steps",
+      "kind": "background",
+      "name": "Bracket graphite steps",
+      "palette": "graphite",
+      "layout": "table-field",
+      "mood": "serious",
+      "moment": "bracket",
+      "tags": [
+        "event",
+        "tournament",
+        "bracket",
+        "knockout",
+        "table",
+        "any-sport"
+      ],
+      "description": "Even graphite field with faint stepped geometric relief for dense bracket text.",
+      "prompt": "Even dark graphite background with very faint embossed stepped geometric relief, subtle brushed texture, uniform low contrast across the image, serious and neutral, ideal behind dense lines of small text.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-bracket-graphite-steps/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-bracket-graphite-steps/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-bracket-graphite-steps/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-bracket-graphite-steps/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-bracket-graphite-steps/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-bracket-graphite-steps/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-bracket-graphite-steps/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-bracket-red-converge",
+      "kind": "background",
+      "name": "Bracket red convergence",
+      "palette": "arena-red",
+      "layout": "spotlight",
+      "mood": "urgent",
+      "moment": "bracket",
+      "tags": [
+        "event",
+        "tournament",
+        "bracket",
+        "knockout",
+        "converge",
+        "any-sport"
+      ],
+      "description": "Dark red with streaks of light converging on a bright point just above centre.",
+      "prompt": "Very dark red background, soft motion streaks of red and coral light converging from all edges toward a bright soft point just above the centre, sense of everything narrowing to one decider, abstract, cinematic.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-bracket-red-converge/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-bracket-red-converge/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-bracket-red-converge/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-bracket-red-converge/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-bracket-red-converge/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-bracket-red-converge/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-bracket-red-converge/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-standings-ice-clean",
+      "kind": "background",
+      "name": "Standings ice clean",
+      "palette": "ice-light",
+      "layout": "table-field",
+      "mood": "clean",
+      "moment": "standings",
+      "tags": [
+        "event",
+        "tournament",
+        "standings",
+        "table",
+        "light",
+        "any-sport"
+      ],
+      "description": "Very light cool grey-blue field with faint horizontal bands, for dark text tables.",
+      "prompt": "Very light cool white and pale blue-grey background with faint soft horizontal bands, extremely low contrast, clean editorial informational look, made for dark text on top, no focal point.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-standings-ice-clean/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-standings-ice-clean/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-standings-ice-clean/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-standings-ice-clean/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-standings-ice-clean/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-standings-ice-clean/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-standings-ice-clean/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-standings-navy-rows",
+      "kind": "background",
+      "name": "Standings navy rows",
+      "palette": "midnight-navy",
+      "layout": "table-field",
+      "mood": "structured",
+      "moment": "standings",
+      "tags": [
+        "event",
+        "tournament",
+        "standings",
+        "table",
+        "rows",
+        "any-sport"
+      ],
+      "description": "Navy with faint alternating horizontal row bands and a soft edge glow.",
+      "prompt": "Deep navy background with faint alternating horizontal bands like table rows, very low contrast, soft blue glow only at the far left and right edges, structured broadcast style, calm everywhere text sits.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-standings-navy-rows/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-standings-navy-rows/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-standings-navy-rows/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-standings-navy-rows/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-standings-navy-rows/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-standings-navy-rows/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-standings-navy-rows/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-standings-graphite-glass",
+      "kind": "background",
+      "name": "Standings graphite glass",
+      "palette": "graphite",
+      "layout": "center-calm",
+      "mood": "neutral",
+      "moment": "standings",
+      "tags": [
+        "event",
+        "tournament",
+        "standings",
+        "table",
+        "glass",
+        "any-sport"
+      ],
+      "description": "Graphite with a frosted glass sheen and soft reflections at the outer edges.",
+      "prompt": "Dark graphite background with a large frosted glass sheen, soft diffused reflections at the outer edges, calm smooth centre, neutral and modern, low contrast, premium results-table backdrop.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-standings-graphite-glass/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-standings-graphite-glass/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-standings-graphite-glass/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-standings-graphite-glass/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-standings-graphite-glass/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-standings-graphite-glass/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-standings-graphite-glass/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-standings-green-lanes",
+      "kind": "background",
+      "name": "Standings green lanes",
+      "palette": "court-green",
+      "layout": "bottom-band",
+      "mood": "fresh",
+      "moment": "standings",
+      "tags": [
+        "event",
+        "tournament",
+        "standings",
+        "table",
+        "lanes",
+        "any-sport"
+      ],
+      "description": "Dark green with light lane streaks at the top and a very calm lower table area.",
+      "prompt": "Dark green background, soft lighter green horizontal lane streaks of light near the top edge, the lower two thirds calm and even for a table of results, fresh club tournament feel, abstract.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-standings-green-lanes/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-standings-green-lanes/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-standings-green-lanes/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-standings-green-lanes/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-standings-green-lanes/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-standings-green-lanes/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-standings-green-lanes/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-announce-sunrise",
+      "kind": "background",
+      "name": "Announcement sunrise",
+      "palette": "sunset-orange",
+      "layout": "spotlight",
+      "mood": "hype",
+      "moment": "announcement",
+      "tags": [
+        "event",
+        "tournament",
+        "announcement",
+        "announce",
+        "coming-soon",
+        "any-sport"
+      ],
+      "description": "Dark warm field with a rising orange glow below centre and soft rays upward.",
+      "prompt": "Dark warm brown background, a large soft orange glow rising from just below the centre like a sunrise, gentle rays of warm light fanning upward, hopeful and exciting, abstract, no horizon objects.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-announce-sunrise/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-announce-sunrise/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-announce-sunrise/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-announce-sunrise/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-announce-sunrise/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-announce-sunrise/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-announce-sunrise/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-announce-electric-burst",
+      "kind": "background",
+      "name": "Announcement electric burst",
+      "palette": "neon-lime",
+      "layout": "center-calm",
+      "mood": "energetic",
+      "moment": "announcement",
+      "tags": [
+        "event",
+        "tournament",
+        "announcement",
+        "announce",
+        "streaks",
+        "any-sport"
+      ],
+      "description": "Near-black with lime light streaks bursting outward around a calm dark centre.",
+      "prompt": "Near-black background, fast lime green and yellow-green light streaks bursting outward from around the centre toward the edges, a calm dark circular centre, youthful energetic launch feel, abstract motion graphics.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-announce-electric-burst/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-announce-electric-burst/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-announce-electric-burst/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-announce-electric-burst/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-announce-electric-burst/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-announce-electric-burst/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-announce-electric-burst/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-announce-rose-glow",
+      "kind": "background",
+      "name": "Announcement rose glow",
+      "palette": "rose-dusk",
+      "layout": "top-band",
+      "mood": "joyful",
+      "moment": "announcement",
+      "tags": [
+        "event",
+        "tournament",
+        "announcement",
+        "announce",
+        "community",
+        "any-sport"
+      ],
+      "description": "Dusky plum with a calm upper half and soft pink light blooms gathering at the bottom.",
+      "prompt": "Dusky deep plum background, upper half calm smooth gradient, soft pink and rose light blooms and bokeh gathering toward the bottom of the image, warm community event feel, abstract.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-announce-rose-glow/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-announce-rose-glow/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-announce-rose-glow/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-announce-rose-glow/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-announce-rose-glow/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-announce-rose-glow/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-announce-rose-glow/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-announce-ocean-waves",
+      "kind": "background",
+      "name": "Announcement ocean waves",
+      "palette": "ocean-blue",
+      "layout": "bottom-band",
+      "mood": "cool",
+      "moment": "announcement",
+      "tags": [
+        "event",
+        "tournament",
+        "announcement",
+        "announce",
+        "waves",
+        "any-sport"
+      ],
+      "description": "Deep blue with layered abstract light waves across the top and a calm lower half.",
+      "prompt": "Deep ocean blue background, layered smooth abstract waves of lighter blue light flowing across the upper part, the lower half calm and even, cool and fresh, premium event poster feel, abstract.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-announce-ocean-waves/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-announce-ocean-waves/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-announce-ocean-waves/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-announce-ocean-waves/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-announce-ocean-waves/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-announce-ocean-waves/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-announce-ocean-waves/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-recap-dusk-gradient",
+      "kind": "background",
+      "name": "Day recap dusk",
+      "palette": "rose-dusk",
+      "layout": "table-field",
+      "mood": "calm",
+      "moment": "recap",
+      "tags": [
+        "event",
+        "tournament",
+        "recap",
+        "day-recap",
+        "evening",
+        "any-sport"
+      ],
+      "description": "Even dusky gradient from plum to deep rose with faint grain, for lists.",
+      "prompt": "Even smooth gradient from deep plum to dusky rose with fine film grain, very low contrast, calm end-of-day mood, no focal point, suitable for lists of text.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-recap-dusk-gradient/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-recap-dusk-gradient/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-recap-dusk-gradient/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-recap-dusk-gradient/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-recap-dusk-gradient/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-recap-dusk-gradient/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-recap-dusk-gradient/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-recap-navy-timeline",
+      "kind": "background",
+      "name": "Day recap timeline",
+      "palette": "midnight-navy",
+      "layout": "full-texture",
+      "mood": "modern",
+      "moment": "recap",
+      "tags": [
+        "event",
+        "tournament",
+        "recap",
+        "day-recap",
+        "timeline",
+        "any-sport"
+      ],
+      "description": "Navy with faint horizontal light trails like a long-exposure timeline, evenly spread.",
+      "prompt": "Deep navy background with faint thin horizontal light trails like a long exposure, evenly spread across the whole image, very low contrast, calm modern recap feel, no focal point.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-recap-navy-timeline/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-recap-navy-timeline/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-recap-navy-timeline/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-recap-navy-timeline/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-recap-navy-timeline/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-recap-navy-timeline/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-recap-navy-timeline/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-recap-graphite-paper",
+      "kind": "background",
+      "name": "Day recap graphite paper",
+      "palette": "graphite",
+      "layout": "table-field",
+      "mood": "serious",
+      "moment": "recap",
+      "tags": [
+        "event",
+        "tournament",
+        "recap",
+        "day-recap",
+        "editorial",
+        "any-sport"
+      ],
+      "description": "Dark graphite with a subtle paper fibre texture, an editorial base for results lists.",
+      "prompt": "Dark graphite background with a subtle fine paper fibre texture and faint mottling, editorial newspaper-at-night feel, uniform low contrast, no focal point.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-recap-graphite-paper/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-recap-graphite-paper/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-recap-graphite-paper/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-recap-graphite-paper/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-recap-graphite-paper/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-recap-graphite-paper/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-recap-graphite-paper/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-recap-sunset-haze",
+      "kind": "background",
+      "name": "Day recap sunset haze",
+      "palette": "sunset-orange",
+      "layout": "center-calm",
+      "mood": "warm",
+      "moment": "recap",
+      "tags": [
+        "event",
+        "tournament",
+        "recap",
+        "day-recap",
+        "haze",
+        "any-sport"
+      ],
+      "description": "Warm haze with orange glow at the edges and a calm dim centre.",
+      "prompt": "Warm dark background with hazy orange and amber glow around the edges, a calm dim centre, soft golden-hour atmosphere, end of a long tournament day, abstract, no landscape.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-recap-sunset-haze/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-recap-sunset-haze/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-recap-sunset-haze/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-recap-sunset-haze/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-recap-sunset-haze/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-recap-sunset-haze/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-recap-sunset-haze/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-podium-gold-plinths",
+      "kind": "background",
+      "name": "Podium gold plinths",
+      "palette": "championship-gold",
+      "layout": "podium",
+      "mood": "celebration",
+      "moment": "podium",
+      "tags": [
+        "event",
+        "tournament",
+        "podium",
+        "winners",
+        "podium",
+        "any-sport"
+      ],
+      "description": "Three abstract stepped light plinths low in the core, the middle tallest, under a warm glow.",
+      "prompt": "Dark warm background, three abstract stepped glowing plinth shapes of soft golden light in the lower part of the centre, the middle one tallest, centred horizontally, calm dark space above them, award ceremony mood, no text, no numbers, no trophies.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-podium-gold-plinths/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-podium-gold-plinths/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-podium-gold-plinths/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-podium-gold-plinths/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-podium-gold-plinths/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-podium-gold-plinths/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-podium-gold-plinths/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-podium-purple-steps",
+      "kind": "background",
+      "name": "Podium purple steps",
+      "palette": "royal-purple",
+      "layout": "podium",
+      "mood": "premium",
+      "moment": "podium",
+      "tags": [
+        "event",
+        "tournament",
+        "podium",
+        "winners",
+        "podium",
+        "any-sport"
+      ],
+      "description": "Purple with three stepped light pools, centre highest, and calm haze above.",
+      "prompt": "Deep purple background, three stepped soft pools of lavender light on the lower part of the centre like an abstract podium, the middle highest, calm hazy space above, prestigious and elegant, no text or numbers.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-podium-purple-steps/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-podium-purple-steps/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-podium-purple-steps/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-podium-purple-steps/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-podium-purple-steps/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-podium-purple-steps/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-podium-purple-steps/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-podium-navy-spot",
+      "kind": "background",
+      "name": "Podium navy spotlights",
+      "palette": "midnight-navy",
+      "layout": "podium",
+      "mood": "confident",
+      "moment": "podium",
+      "tags": [
+        "event",
+        "tournament",
+        "podium",
+        "winners",
+        "spotlights",
+        "any-sport"
+      ],
+      "description": "Navy with three downward spotlights landing on stepped shapes low in the core.",
+      "prompt": "Midnight navy background, three soft downward spotlights landing on three stepped abstract light blocks in the lower part of the centre, middle block tallest, calm dark upper area, ceremony feel, no text, no numbers.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-podium-navy-spot/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-podium-navy-spot/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-podium-navy-spot/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-podium-navy-spot/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-podium-navy-spot/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-podium-navy-spot/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-podium-navy-spot/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-podium-ice-steps",
+      "kind": "background",
+      "name": "Podium ice steps",
+      "palette": "ice-light",
+      "layout": "podium",
+      "mood": "clean",
+      "moment": "podium",
+      "tags": [
+        "event",
+        "tournament",
+        "podium",
+        "winners",
+        "light",
+        "any-sport"
+      ],
+      "description": "Pale cool white with three soft-shadowed stepped forms low in the core.",
+      "prompt": "Very light cool white and pale grey-blue background, three soft stepped abstract forms with gentle shadows in the lower part of the centre, the middle tallest, clean bright minimal studio look, calm area above, no text, no numbers.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-podium-ice-steps/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-podium-ice-steps/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-podium-ice-steps/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-podium-ice-steps/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-podium-ice-steps/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-podium-ice-steps/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-podium-ice-steps/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-draw-reveal-curtain",
+      "kind": "background",
+      "name": "Draw reveal curtain",
+      "palette": "royal-purple",
+      "layout": "center-calm",
+      "mood": "reveal",
+      "moment": "draw",
+      "tags": [
+        "event",
+        "tournament",
+        "draw",
+        "draw",
+        "reveal",
+        "any-sport"
+      ],
+      "description": "Purple with soft light leaking from a central vertical opening, like a reveal.",
+      "prompt": "Deep purple background, soft bright light leaking through a narrow vertical opening in the centre as if something is about to be revealed, haze and soft rays spreading outward, dramatic but calm, abstract, no curtains or stage objects.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-draw-reveal-curtain/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-draw-reveal-curtain/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-draw-reveal-curtain/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-draw-reveal-curtain/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-draw-reveal-curtain/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-draw-reveal-curtain/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-draw-reveal-curtain/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-draw-cards-scatter",
+      "kind": "background",
+      "name": "Draw reveal scatter",
+      "palette": "midnight-navy",
+      "layout": "full-texture",
+      "mood": "anticipation",
+      "moment": "draw",
+      "tags": [
+        "event",
+        "tournament",
+        "draw",
+        "draw",
+        "cards",
+        "any-sport"
+      ],
+      "description": "Navy with softly blurred blank rounded rectangles floating at different depths.",
+      "prompt": "Navy background with softly out-of-focus blank rounded rectangle shapes floating at different depths and angles, like abstract blank cards, faint blue rim light, even across the image, anticipation, no text, no symbols on the shapes.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-draw-cards-scatter/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-draw-cards-scatter/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-draw-cards-scatter/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-draw-cards-scatter/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-draw-cards-scatter/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-draw-cards-scatter/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-draw-cards-scatter/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-draw-teal-orbit",
+      "kind": "background",
+      "name": "Draw reveal orbit",
+      "palette": "electric-teal",
+      "layout": "spotlight",
+      "mood": "reveal",
+      "moment": "draw",
+      "tags": [
+        "event",
+        "tournament",
+        "draw",
+        "draw",
+        "orbit",
+        "any-sport"
+      ],
+      "description": "Dark teal with faint orbit rings of light circling a bright point above centre.",
+      "prompt": "Dark teal background, faint thin elliptical orbit rings of cyan light circling a bright soft point just above the centre, digital particles along the rings, a sense of selection and reveal, abstract, calm centre.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-draw-teal-orbit/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-draw-teal-orbit/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-draw-teal-orbit/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-draw-teal-orbit/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-draw-teal-orbit/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-draw-teal-orbit/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-draw-teal-orbit/cover.webp"
+      }
+    },
+    {
+      "id": "bg-event-draw-red-shutter",
+      "kind": "background",
+      "name": "Draw reveal shutter",
+      "palette": "arena-red",
+      "layout": "split-versus",
+      "mood": "edgy",
+      "moment": "draw",
+      "tags": [
+        "event",
+        "tournament",
+        "draw",
+        "draw",
+        "versus",
+        "any-sport"
+      ],
+      "description": "Dark red split by a bright diagonal light seam, with soft shutter blades on both sides.",
+      "prompt": "Very dark red background split by a bright coral-white diagonal light seam through the exact centre from upper right to lower left, faint abstract camera-shutter blade shapes on both sides in low contrast, edgy reveal energy, calm halves.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "outputs": [
+        {
+          "role": "master",
+          "path": "social/assets/backgrounds/bg-event-draw-red-shutter/master.webp",
+          "width": 1254,
+          "height": 1254,
+          "format": "webp",
+          "quality": 85,
+          "maxBytes": 2500000
+        }
+      ],
+      "derivedCrops": {
+        "square": "social/assets/backgrounds/bg-event-draw-red-shutter/square.webp",
+        "portrait": "social/assets/backgrounds/bg-event-draw-red-shutter/portrait.webp",
+        "story": "social/assets/backgrounds/bg-event-draw-red-shutter/story.webp",
+        "landscape": "social/assets/backgrounds/bg-event-draw-red-shutter/landscape.webp",
+        "feed": "social/assets/backgrounds/bg-event-draw-red-shutter/feed.webp",
+        "cover": "social/assets/backgrounds/bg-event-draw-red-shutter/cover.webp"
+      }
+    }
+  ],
+  "counts": {
+    "backgrounds": 40,
+    "backgroundCropsWeCut": 240
+  }
+}
