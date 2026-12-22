@@ -76,5 +76,6 @@ test('a tournament logo draws at its own pixel size, contained when larger, neve
     assert.deepEqual(await draw([100, 40], 'right'), [10, -20, 100, 40], 'right aligned at its own size');
     assert.equal(await draw([0, 0]), undefined, 'a zero-size image draws nothing and does not throw');
     assert.equal(await draw([0, 50]), undefined, 'a zero-width image draws nothing');
+    assert.equal(await draw([undefined, null]), undefined, 'an image with no reported size draws nothing and does not throw');
   } finally { Object.assign(globalThis, previous); }
 });
