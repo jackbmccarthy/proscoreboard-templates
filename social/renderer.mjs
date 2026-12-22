@@ -76,6 +76,7 @@ async function loadImage(source) {
  * left, centre or right by the layer's align.
  */
 function drawContainImage(context, image, layer) {
+  if (!(image.naturalWidth > 0 && image.naturalHeight > 0 && layer.width > 0 && layer.height > 0)) return;
   const scale = Math.min(1, layer.width / image.naturalWidth, layer.height / image.naturalHeight);
   const width = image.naturalWidth * scale, height = image.naturalHeight * scale;
   const x = layer.align === 'left' ? -layer.width / 2 : layer.align === 'right' ? layer.width / 2 - width : -width / 2;
