@@ -12,6 +12,22 @@ const MAX_JSON_BYTES = 8_000_000;
 const ID = /^starter-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const HASH = /^[a-f0-9]{64}$/;
 const META_KEYS = ['id', 'name', 'description', 'category', 'colors', 'published'];
+// Optional Automated graphics metadata (2026-12-21): the data types a design is for, and what an event-level design
+// needs in the event's data before it can be drawn. Catalog entries carry both so the app can filter and grey out.
+const OPTIONAL_META_KEYS = ['dataTypes', 'dataNeeds'];
+export const DATA_TYPES = Object.freeze(['match', 'tournament', 'competition']);
+export const DATA_NEEDS = Object.freeze(['finalPlayed', 'groupsDrawn', 'drawMade']);
+const FIELD_NEEDS = Object.freeze({ championName: 'finalPlayed', runnerUpName: 'finalPlayed', groupName: 'groupsDrawn' });
+/** What an event-level document needs (the application's graphicRequirements): finals for champion and runner-up, groups for group names and tables, the draw for brackets. */
+export function documentDataNeeds(document) {
+  const needed = new Set();
+  for (const layer of document.layers) {
+    if (layer.type === 'groupTable') needed.add('groupsDrawn');
+    else if (layer.type === 'bracket') needed.add('drawMade');
+    else if (layer.type === 'boundText' && Object.hasOwn(FIELD_NEEDS, layer.field)) needed.add(FIELD_NEEDS[layer.field]);
+  }
+  return DATA_NEEDS.filter((need) => needed.has(need));
+}
 
 export function assertSafeRelativePath(value) {
   if (typeof value !== 'string' || !value || value.length > 1024 || /[\\\u0000-\u001f\u007f%?#:]/.test(value)
@@ -79,7 +95,7 @@ async function readBounded(root, relative) {
 
 function validateMetadata(entry, seen) {
   if (!entry || typeof entry !== 'object' || Array.isArray(entry)
-    || Object.keys(entry).sort().join(',') !== [...META_KEYS].sort().join(',')) throw new Error('Manifest entries must contain exactly id, name, description, category, colors, published.');
+    || Object.keys(entry).filter((key) => !OPTIONAL_META_KEYS.includes(key)).sort().join(',') !== [...META_KEYS].sort().join(',')) throw new Error('Manifest entries must contain exactly id, name, description, category, colors, published, and optionally dataTypes and dataNeeds.');
   if (typeof entry.id !== 'string' || entry.id.length > 160 || !ID.test(entry.id)) throw new Error('Invalid starter template id.');
   if (seen.has(entry.id)) throw new Error(`Duplicate template id: ${entry.id}`);
   seen.add(entry.id);
@@ -87,7 +103,14 @@ function validateMetadata(entry, seen) {
     const text = entry[key];
     if (typeof text !== 'string' || !text || text.trim() !== text || text.length > limit || /[\u0000-\u001f\u007f]/.test(text)) throw new Error(`Invalid manifest ${key}: ${entry.id}`);
   }
-  if (!['winners', 'results', 'matchday', 'event', 'recap'].includes(entry.category)) throw new Error(`Invalid category: ${entry.id}`);
+  if (!['winners', 'results', 'matchday', 'event', 'recap', 'standings', 'bracket'].includes(entry.category)) throw new Error(`Invalid category: ${entry.id}`);
+  for (const [key, allowed] of [['dataTypes', DATA_TYPES], ['dataNeeds', DATA_NEEDS]]) {
+    if (!Object.hasOwn(entry, key)) continue;
+    const value = entry[key];
+    if (!Array.isArray(value) || (key === 'dataTypes' && !value.length) || value.some((item) => !allowed.includes(item))
+      || new Set(value).size !== value.length || value.join(',') !== allowed.filter((item) => value.includes(item)).join(',')) throw new Error(`Invalid ${key}: ${entry.id}`);
+  }
+  if (Object.hasOwn(entry, 'dataNeeds') && !entry.dataTypes?.some((type) => type !== 'match')) throw new Error(`dataNeeds needs a tournament or competition data type: ${entry.id}`);
   if (typeof entry.published !== 'boolean') throw new Error(`published must be boolean: ${entry.id}`);
   if (!Array.isArray(entry.colors) || entry.colors.length < 2 || entry.colors.length > 8
     || entry.colors.some((color) => typeof color !== 'string' || !/^#[0-9a-f]{6}$/.test(color))
@@ -115,12 +138,16 @@ export async function buildSocialCatalog({ root = DEFAULT_ROOT, check = false } 
     if (document.id !== entry.id) throw new Error(`Manifest/document identity mismatch: ${entry.id}`);
     const palette = new Set([document.backgroundColor, ...document.layers.flatMap((layer) => [layer.color, layer.fill])]);
     if (entry.colors.some((color) => !palette.has(color))) throw new Error(`Manifest palette is not present in document: ${entry.id}`);
+    const eventLevel = entry.dataTypes?.some((type) => type !== 'match');
+    if (eventLevel && (document.scope ?? 'match') === 'match') throw new Error(`Event data types need a tournament or competition scope: ${entry.id}`);
+    if (eventLevel && JSON.stringify(entry.dataNeeds ?? []) !== JSON.stringify(documentDataNeeds(document))) throw new Error(`dataNeeds does not match the document's layers: ${entry.id}`);
     warningCount += inspectSocialTemplate(document).warnings.length;
     const hash = contentHash(document), documentPath = `social/published/${hash}.json`;
     blobs.set(documentPath, `${JSON.stringify(document)}\n`);
     templates.push({ id: entry.id, name: document.name, description: entry.description, category: entry.category,
       preset: document.preset, width: document.width, height: document.height, colors: entry.colors,
-      published: entry.published, contentHash: hash, documentPath });
+      published: entry.published, contentHash: hash, documentPath,
+      ...(entry.dataTypes ? { dataTypes: entry.dataTypes } : {}), ...(Object.hasOwn(entry, 'dataNeeds') ? { dataNeeds: entry.dataNeeds } : {}) });
   }
   const sourceDirectory = await checkedPath(root, 'social/templates', { directory: true });
   for (const name of await readdir(sourceDirectory)) {

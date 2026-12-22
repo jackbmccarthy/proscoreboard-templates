@@ -1,6 +1,53 @@
 // Browser-only counterpart of features/socialGraphics/socialGraphicExport.ts.
 // Cover cropping, center-origin rotation, line height and alignment mirror the app.
-export const SAMPLE_VALUES = Object.freeze({ championName: 'Champion Name', winnerName: 'Winner Name', loserName: 'Runner-up', competitorA: 'Competitor A', competitorB: 'Competitor B', scoreA: '0', scoreB: '0', eventName: 'Event name', roundLabel: 'Final', dateLabel: 'Event date', statusLabel: 'Final' });
+// tournamentLogo has no sample value: previews show the layout without a logo, the way a tournament without one looks.
+export const SAMPLE_VALUES = Object.freeze({ championName: 'Champion Name', winnerName: 'Winner Name', loserName: 'Runner-up', competitorA: 'Competitor A', competitorB: 'Competitor B', scoreA: '0', scoreB: '0', eventName: 'Event name', roundLabel: 'Final', dateLabel: 'Event date', statusLabel: 'Final', competitionName: 'Competition name', tournamentName: 'Tournament name', groupName: 'Group A', stageLabel: 'Group stage', runnerUpName: 'Runner-up Name', eventStatus: 'In progress' });
+export const PLACEHOLDER_LABELS = Object.freeze({ groupTable: 'Live group table', bracket: 'Live bracket' });
+
+/**
+ * Where a group table or bracket of the given aspect (width / height) sits inside its layer, in layer coordinates:
+ * as large as fits with its proportions kept (at most `maxScale` times its natural size when that is given), centred
+ * vertically, and placed left, centre or right by the layer's align.
+ */
+export function fitPlaceholderRect(layer, aspect, natural, maxScale = 3) {
+  const ratio = Number.isFinite(aspect) && aspect > 0 ? aspect : layer.width / layer.height;
+  let width = Math.min(layer.width, layer.height * ratio), height = Math.min(layer.height, layer.width / ratio);
+  if (natural && natural.width > 0 && width > natural.width * maxScale) { width = natural.width * maxScale; height = width / ratio; }
+  const x = layer.align === 'left' ? 0 : layer.align === 'right' ? layer.width - width : (layer.width - width) / 2;
+  return { x, y: (layer.height - height) / 2, width, height };
+}
+/** The small tag that marks sample content: drawn in layer coordinates (origin at the layer centre). */
+export function drawPlaceholderTag(context, layer, label) {
+  const fontSize = Math.max(12, Math.min(28, Math.round(Math.min(layer.width, layer.height) / 14)));
+  context.save();
+  context.font = `800 ${fontSize}px Arial, sans-serif`; context.textAlign = 'left'; context.textBaseline = 'middle';
+  const padding = Math.round(fontSize * 0.6), width = Math.min(layer.width, context.measureText(label).width + padding * 2), height = Math.round(fontSize * 1.8);
+  const x = -layer.width / 2, y = -layer.height / 2;
+  context.globalAlpha *= 0.92; context.fillStyle = '#111827'; context.fillRect(x, y, width, height);
+  context.fillStyle = '#facc15'; context.fillRect(x, y, Math.max(3, Math.round(fontSize / 5)), height);
+  context.fillStyle = '#ffffff'; context.fillText(label, x + padding, y + height / 2, width - padding * 1.5);
+  context.restore();
+}
+/** A neutral sketch for hosts without the graphics engine: a dashed frame with table rows or bracket lines. */
+function drawPlaceholderSketch(context, layer) {
+  const left = -layer.width / 2, top = -layer.height / 2;
+  context.save();
+  context.fillStyle = 'rgba(148,163,184,0.18)'; context.fillRect(left, top, layer.width, layer.height);
+  context.strokeStyle = 'rgba(148,163,184,0.9)'; context.lineWidth = 2; context.setLineDash([10, 6]);
+  context.strokeRect(left + 1, top + 1, layer.width - 2, layer.height - 2); context.setLineDash([]);
+  context.fillStyle = 'rgba(148,163,184,0.55)';
+  if (layer.type === 'groupTable') {
+    const rows = 4, rowHeight = layer.height / (rows + 2);
+    for (let row = 0; row < rows; row++) context.fillRect(left + layer.width * 0.1, top + rowHeight * (row + 1.25), layer.width * 0.8, rowHeight * 0.6);
+  } else {
+    const columns = 3, width = layer.width / (columns * 2);
+    for (let column = 0; column < columns; column++) {
+      const count = 2 ** (columns - column - 1), step = layer.height / count;
+      for (let index = 0; index < count; index++) context.fillRect(left + width * (column * 2 + 0.5), top + step * (index + 0.35), width, step * 0.3);
+    }
+  }
+  context.restore();
+}
 
 export function safeImageSource(source) {
   if (typeof source !== 'string' || source.length > 2_000_064) return false;
@@ -22,6 +69,25 @@ async function loadImage(source) {
   });
   if (image.naturalWidth * image.naturalHeight > 32_000_000) throw new Error('Imported image exceeds 32 megapixels.');
   return image;
+}
+/** A logo drawn whole inside its layer: scaled to fit, centred vertically, placed left, centre or right by the layer's align. */
+function drawContainImage(context, image, layer) {
+  const scale = Math.min(layer.width / image.naturalWidth, layer.height / image.naturalHeight);
+  const width = image.naturalWidth * scale, height = image.naturalHeight * scale;
+  const x = layer.align === 'left' ? -layer.width / 2 : layer.align === 'right' ? layer.width / 2 - width : -width / 2;
+  context.drawImage(image, x, -height / 2, width, height);
+}
+/** Logo image components (the tournament logo) are contained, never cropped. */
+export const LOGO_COMPONENTS = Object.freeze(['tournamentLogo']);
+/**
+ * The picture an image layer shows: its own embedded image, or for an image component (a flag, the tournament logo)
+ * the embedded image passed in `values` under the component's key. Missing or unsafe values give '' and the layer
+ * draws nothing, so a template without a tournament logo stays clean.
+ */
+export function imageLayerSource(layer, values = {}) {
+  if (layer.src) return layer.src;
+  const value = layer.component ? values[layer.component] : '';
+  return typeof value === 'string' && safeImageSource(value) ? value : '';
 }
 function drawCoverImage(context, image, x, y, width, height) {
   const scale = Math.max(width / image.naturalWidth, height / image.naturalHeight);
@@ -68,19 +134,31 @@ export function hitTestLayer(layer, x, y) {
   const dx = x - layer.x - layer.width / 2; const dy = y - layer.y - layer.height / 2;
   return Math.abs(dx * Math.cos(radians) - dy * Math.sin(radians)) <= layer.width / 2 && Math.abs(dx * Math.sin(radians) + dy * Math.cos(radians)) <= layer.height / 2;
 }
-export async function renderSocialGraphic(template, values = {}) {
+/**
+ * Renders a template to a canvas. Group table and bracket layers are drawn by `options.drawPlaceholder(context, layer)`
+ * when given (the app draws them with its graphics engine): it returns 'live' for real data, 'sample' for sample data,
+ * or false to fall back to a neutral sketch. Anything but 'live' carries the placeholder tag.
+ */
+export async function renderSocialGraphic(template, values = {}, options = {}) {
   if (!Number.isFinite(template.width) || !Number.isFinite(template.height) || template.width <= 0 || template.height <= 0 || template.width * template.height > 32_000_000) throw new Error('Invalid canvas dimensions.');
   const canvas = document.createElement('canvas'); canvas.width = template.width; canvas.height = template.height;
   const context = canvas.getContext('2d'); if (!context) throw new Error('Canvas rendering is unavailable.');
   context.fillStyle = template.backgroundColor; context.fillRect(0, 0, canvas.width, canvas.height);
   if (template.backgroundImage) drawCoverImage(context, await loadImage(template.backgroundImage), 0, 0, canvas.width, canvas.height);
   for (const layer of template.layers) {
-    if (layer.type === 'image' && !layer.src) continue;
+    const source = layer.type === 'image' ? imageLayerSource(layer, values) : '';
+    if (layer.type === 'image' && !source) continue;
     context.save(); context.globalAlpha = layer.opacity;
     context.translate(layer.x + layer.width / 2, layer.y + layer.height / 2); context.rotate(layer.rotation * Math.PI / 180);
     try {
       if (layer.type === 'shape') { context.fillStyle = layer.fill; context.fillRect(-layer.width / 2, -layer.height / 2, layer.width, layer.height); }
-      else if (layer.type === 'image') drawCoverImage(context, await loadImage(layer.src), -layer.width / 2, -layer.height / 2, layer.width, layer.height);
+      else if (layer.type === 'image' && LOGO_COMPONENTS.includes(layer.component)) drawContainImage(context, await loadImage(source), layer);
+      else if (layer.type === 'image') drawCoverImage(context, await loadImage(source), -layer.width / 2, -layer.height / 2, layer.width, layer.height);
+      else if (layer.type === 'groupTable' || layer.type === 'bracket') {
+        const drawn = options.drawPlaceholder ? await options.drawPlaceholder(context, layer) : false;
+        if (!drawn) drawPlaceholderSketch(context, layer);
+        if (drawn !== 'live') drawPlaceholderTag(context, layer, options.placeholderLabels?.[layer.type] || PLACEHOLDER_LABELS[layer.type]);
+      }
       else drawTextLayer(context, layer, layer.type === 'boundText' ? String(values[layer.field] ?? '') : layer.text || '');
     } finally { context.restore(); }
   }
