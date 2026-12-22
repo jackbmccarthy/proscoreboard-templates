@@ -52,7 +52,14 @@ an agent brief with the stable layer ID, properties and source hash, then review
 agent's changes in the same editor. PNG export uses the same renderer as ProScoreboard.
 
 - `social/templates/*.json`: authored social designs, including the original three
-  starters and nine additional compositions.
+  starters, nine additional match compositions, and the event designs
+  (`starter-event-<design>-<square|portrait|story|landscape>`, scope `tournament`).
+  Event designs bind `tournamentName` and the `tournamentLogo` image component (an
+  image layer with `component: "tournamentLogo"` and `src: ""`; it draws the logo whole,
+  or nothing when the tournament has none) and embed a background from `social/assets`.
+- Optional manifest metadata: `dataTypes` (`match`, `tournament`, `competition`) and,
+  for event designs, `dataNeeds` (`finalPlayed`, `groupsDrawn`, `drawMade`). The builder
+  checks `dataNeeds` against the document's layers and copies both into the catalog.
 - `social/manifest.json`: names, categories, palettes and publication state.
 - `social/catalog.json`: generated metadata index, with immutable document hashes.
 - `social/published/<hash>.json`: full layer documents; retain historical hashes.

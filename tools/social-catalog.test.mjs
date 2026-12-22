@@ -6,12 +6,18 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { SOCIAL_FIELDS, SOCIAL_FONTS, SOCIAL_PRESETS, SOCIAL_TEMPLATE_SCHEMA_VERSION, inspectSocialTemplate, validateSocialTemplate } from '../social/contract.mjs';
-import { assertSafeRelativePath, buildSocialCatalog, contentHash, validatePublishedDocument } from './build-social-catalog.mjs';
+import { assertSafeRelativePath, buildSocialCatalog, contentHash, documentDataNeeds, validatePublishedDocument } from './build-social-catalog.mjs';
+import { imageLayerSource } from '../social/renderer.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TEMP = await realpath(tmpdir());
 const manifest = JSON.parse(await readFile(path.join(ROOT, 'social/manifest.json'), 'utf8'));
 const originals = await Promise.all(manifest.map(async (entry) => JSON.parse(await readFile(path.join(ROOT, `social/templates/${entry.id}.json`), 'utf8'))));
+// The original twelve match designs; event designs (2026-12-21) are covered by their own tests below.
+const ORIGINAL_IDS = ['starter-champion', 'starter-final-score', 'starter-match-day', 'starter-victory-redline', 'starter-laureate-editorial', 'starter-result-split',
+  'starter-matchday-duotone', 'starter-recap-scorecast', 'starter-recap-pressbox', 'starter-event-courtline', 'starter-event-yellow-poster', 'starter-result-verdict'];
+const firstTwelve = originals.filter((document) => ORIGINAL_IDS.includes(document.id));
+const eventDocuments = originals.filter((document) => !ORIGINAL_IDS.includes(document.id));
 const fresh = () => structuredClone(originals[0]);
 const layer = () => structuredClone(originals[0].layers[0]);
 const jsonWrite = (file, value) => writeFile(file, `${JSON.stringify(value, null, 2)}\n`);
@@ -35,27 +41,28 @@ async function snapshot(root, relative = '') {
   return result;
 }
 
-test('public constants preserve all fourteen exact presets, eleven fields, and five fonts', () => {
+test('public constants preserve all fourteen exact presets, seventeen fields, and five fonts', () => {
   assert.equal(SOCIAL_TEMPLATE_SCHEMA_VERSION, 1);
   assert.deepEqual(Object.fromEntries(Object.entries(SOCIAL_PRESETS).map(([key, value]) => [key, [value.width, value.height]])), {
     instagramSquare: [1080, 1080], instagramPortrait: [1080, 1350], instagramStory: [1080, 1920], tiktokVertical: [1080, 1920],
     facebookLandscape: [1200, 630], facebookCover: [1640, 630], xLandscape: [1600, 900], linkedinLandscape: [1200, 627],
     youtubeThumbnail: [1280, 720], pinterestPin: [1000, 1500], square: [1080, 1080], portrait: [1080, 1350], story: [1080, 1920], landscape: [1200, 628]
   });
-  assert.deepEqual(SOCIAL_FIELDS.map((field) => field.value).sort(), ['championName', 'competitorA', 'competitorB', 'dateLabel', 'eventName', 'loserName', 'roundLabel', 'scoreA', 'scoreB', 'statusLabel', 'winnerName']);
+  assert.deepEqual(SOCIAL_FIELDS.map((field) => field.value).sort(), ['championName', 'competitionName', 'competitorA', 'competitorB', 'dateLabel', 'eventName', 'eventStatus', 'groupName',
+    'loserName', 'roundLabel', 'runnerUpName', 'scoreA', 'scoreB', 'stageLabel', 'statusLabel', 'tournamentName', 'winnerName']);
   assert.deepEqual(SOCIAL_FONTS, ['Arial, sans-serif', 'Georgia, serif', 'Impact, sans-serif', 'Trebuchet MS, sans-serif', 'Verdana, sans-serif']);
   assert.ok(Object.isFrozen(SOCIAL_PRESETS.square));
   assert.ok(Object.isFrozen(SOCIAL_FIELDS[0]));
 });
 
 test('all twelve authored designs are valid original documents with live fields and no photos', () => {
-  assert.equal(manifest.length, 12);
-  assert.equal(new Set(manifest.map((entry) => entry.id)).size, 12);
-  assert.deepEqual(new Set(manifest.map((entry) => entry.category)), new Set(['winners', 'results', 'matchday', 'event', 'recap']));
-  assert.ok(new Set(originals.map((value) => value.preset)).size >= 8);
-  assert.equal(new Set(originals.map((value) => JSON.stringify(value.layers))).size, 12);
+  assert.equal(firstTwelve.length, 12);
+  assert.equal(new Set(manifest.map((entry) => entry.id)).size, manifest.length);
+  assert.deepEqual(new Set(manifest.filter((entry) => ORIGINAL_IDS.includes(entry.id)).map((entry) => entry.category)), new Set(['winners', 'results', 'matchday', 'event', 'recap']));
+  assert.ok(new Set(firstTwelve.map((value) => value.preset)).size >= 8);
+  assert.equal(new Set(firstTwelve.map((value) => JSON.stringify(value.layers))).size, 12);
   assert.deepEqual(originals.slice(0, 3).map((value) => [value.id, value.layers.length]), [['starter-champion', 6], ['starter-final-score', 9], ['starter-match-day', 7]]);
-  for (const document of originals) {
+  for (const document of firstTwelve) {
     const before = JSON.stringify(document);
     assert.strictEqual(validateSocialTemplate(document), document);
     assert.equal(JSON.stringify(document), before);
@@ -166,13 +173,14 @@ test('image sources reject remote, SVG, executable, malformed, spoofed and overs
   }
 });
 
-test('catalog has all twelve exact dimensions, prescribed hashes, paths and deterministic revision', async () => {
+test('catalog has every exact dimension, prescribed hashes, paths and deterministic revision', async () => {
   const { catalog, warningCount } = await buildSocialCatalog({ check: true });
-  assert.equal(catalog.templates.length, 12);
+  assert.equal(catalog.templates.length, manifest.length);
   assert.equal(warningCount, 0);
   assert.equal(catalog.revision, createHash('sha256').update(JSON.stringify(catalog.templates)).digest('hex'));
   for (const entry of catalog.templates) {
-    assert.deepEqual(Object.keys(entry), ['id', 'name', 'description', 'category', 'preset', 'width', 'height', 'colors', 'published', 'contentHash', 'documentPath']);
+    const keys = ['id', 'name', 'description', 'category', 'preset', 'width', 'height', 'colors', 'published', 'contentHash', 'documentPath'];
+    assert.deepEqual(Object.keys(entry), ORIGINAL_IDS.includes(entry.id) ? keys : [...keys, 'dataTypes', 'dataNeeds']);
     const source = originals.find((document) => document.id === entry.id);
     const hash = createHash('sha256').update(JSON.stringify(source)).digest('hex');
     assert.equal(entry.contentHash, hash);
@@ -321,5 +329,54 @@ test('unexpected photos, archives and non-hash published files are excluded', as
     await buildSocialCatalog({ root });
     await writeFile(path.join(root, relative), 'not export content');
     await assert.rejects(buildSocialCatalog({ root }), /Unexpected/);
+  }
+});
+
+test('event designs: at least thirty, four aspects each, tournament scope, logo and name bound, needs declared', async () => {
+  const designs = new Map();
+  for (const document of eventDocuments) {
+    const match = /^starter-event-(.+)-(square|portrait|story|landscape)$/.exec(document.id);
+    assert.ok(match, document.id);
+    designs.set(match[1], [...(designs.get(match[1]) ?? []), match[2]]);
+    assert.equal(document.scope, 'tournament');
+    assert.match(document.backgroundImage, /^data:image\/webp;base64,/);
+    const inspection = inspectSocialTemplate(document);
+    assert.deepEqual([inspection.errors, inspection.warnings], [[], []]);
+    assert.ok(inspection.fields.includes('tournamentLogo'), `${document.id} binds the tournament logo`);
+    assert.ok(inspection.fields.includes('tournamentName'), `${document.id} binds the tournament name`);
+    assert.ok(document.layers.every((layer) => layer.type !== 'image' || (layer.component === 'tournamentLogo' && layer.src === '')));
+    const entry = manifest.find((item) => item.id === document.id);
+    assert.deepEqual(entry.dataTypes, ['tournament', 'competition']);
+    assert.deepEqual(entry.dataNeeds, documentDataNeeds(document));
+  }
+  assert.ok(designs.size >= 30);
+  for (const [design, aspects] of designs) assert.deepEqual(aspects.sort(), ['landscape', 'portrait', 'square', 'story'], design);
+});
+
+test('tournamentLogo is an image component: empty without a logo, never warned, unknown components rejected', () => {
+  const png = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aC1sAAAAASUVORK5CYII=';
+  const document = fresh();
+  document.layers = [{ ...layer(), type: 'image', component: 'tournamentLogo', src: '' }];
+  assert.strictEqual(validateSocialTemplate(document), document);
+  assert.deepEqual(inspectSocialTemplate(document).warnings, []);
+  assert.deepEqual(inspectSocialTemplate(document).fields, ['tournamentLogo']);
+  assert.equal(imageLayerSource(document.layers[0], {}), '');
+  assert.equal(imageLayerSource(document.layers[0], { tournamentLogo: 'https://example.com/logo.png' }), '');
+  assert.equal(imageLayerSource(document.layers[0], { tournamentLogo: png }), png);
+  document.layers[0].component = 'sponsorLogo';
+  assert.throws(() => validateSocialTemplate(document), /image component/);
+  document.layers[0] = { ...layer(), type: 'text', text: 'X', component: 'tournamentLogo' };
+  assert.throws(() => validateSocialTemplate(document), /component/);
+});
+
+test('manifest dataTypes and dataNeeds are validated against the document', async (t) => {
+  const entry = manifest.find((item) => item.id === eventDocuments[0].id);
+  const root = await fixture(t, [entry]);
+  await buildSocialCatalog({ root });
+  const manifestPath = path.join(root, 'social/manifest.json');
+  for (const bad of [{ dataTypes: [] }, { dataTypes: ['team'] }, { dataNeeds: ['finalPlayed', 'finalPlayed'] }, { dataNeeds: ['drawMade', 'finalPlayed'] },
+    { dataNeeds: [] }, { dataTypes: ['match'] }, { extra: true }]) {
+    await jsonWrite(manifestPath, [{ ...entry, ...bad }]);
+    await assert.rejects(buildSocialCatalog({ root, check: false }));
   }
 });

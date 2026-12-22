@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "36baa51ecaf51d08df916e1f95864444406628a69f4a579d8b7d640473284cec",
+  "revision": "cee0f19951176b99e8890e989c2b306b9c432a0b2763863ea79e75704fca7e96",
   "templates": [
     {
       "id": "starter-champion",
@@ -20,6 +20,1222 @@
       "documentPath": "social/published/7f6737348b402d1d8a3d42f090171f8decfff6b78f6ffb4e9b81dfd75b0b222e.json"
     },
     {
+      "id": "starter-event-announce-community-landscape",
+      "name": "Tournament welcome (landscape)",
+      "description": "A warm community welcome with the tournament logo and name. Landscape layout.",
+      "category": "event",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "30844970016c2396b7a4fdd1d3032583c6fd3a7fd8040874b3b30fa9d590a987",
+      "documentPath": "social/published/30844970016c2396b7a4fdd1d3032583c6fd3a7fd8040874b3b30fa9d590a987.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-community-portrait",
+      "name": "Tournament welcome (portrait)",
+      "description": "A warm community welcome with the tournament logo and name. Portrait layout.",
+      "category": "event",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "1b17fb0dc612699a48f2f2dfaa1c6bd802b3e1513732ccdee126edc37678da94",
+      "documentPath": "social/published/1b17fb0dc612699a48f2f2dfaa1c6bd802b3e1513732ccdee126edc37678da94.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-community-square",
+      "name": "Tournament welcome (square)",
+      "description": "A warm community welcome with the tournament logo and name. Square layout.",
+      "category": "event",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "b1890100c2a3e5d14154a38c7b9ef5d4d62ca0b21626a4b9ceb1c9283b234a32",
+      "documentPath": "social/published/b1890100c2a3e5d14154a38c7b9ef5d4d62ca0b21626a4b9ceb1c9283b234a32.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-community-story",
+      "name": "Tournament welcome (story)",
+      "description": "A warm community welcome with the tournament logo and name. Story layout.",
+      "category": "event",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "53d426d5a9476cb0a1c4120e98c5dc1962206a9f1914b71f04b4683f38e9eb2e",
+      "documentPath": "social/published/53d426d5a9476cb0a1c4120e98c5dc1962206a9f1914b71f04b4683f38e9eb2e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-electric-landscape",
+      "name": "Tournament launch (landscape)",
+      "description": "An energetic lime launch card for the tournament and event. Landscape layout.",
+      "category": "event",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0a0f02",
+        "#b6f23a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8309444b7d69e7e264c29468796b2a3fabfbe51a38866fa9007ff1168bf4acd2",
+      "documentPath": "social/published/8309444b7d69e7e264c29468796b2a3fabfbe51a38866fa9007ff1168bf4acd2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-electric-portrait",
+      "name": "Tournament launch (portrait)",
+      "description": "An energetic lime launch card for the tournament and event. Portrait layout.",
+      "category": "event",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0a0f02",
+        "#b6f23a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "cca94c4f98bebc834fd696fc4a800d8342ddb7d858acf309a575021a5d322088",
+      "documentPath": "social/published/cca94c4f98bebc834fd696fc4a800d8342ddb7d858acf309a575021a5d322088.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-electric-square",
+      "name": "Tournament launch (square)",
+      "description": "An energetic lime launch card for the tournament and event. Square layout.",
+      "category": "event",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0a0f02",
+        "#b6f23a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "43179f4a41c0dbf3b60d480592eea6063fd6399711cc98412d91ee81e45778b6",
+      "documentPath": "social/published/43179f4a41c0dbf3b60d480592eea6063fd6399711cc98412d91ee81e45778b6.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-electric-story",
+      "name": "Tournament launch (story)",
+      "description": "An energetic lime launch card for the tournament and event. Story layout.",
+      "category": "event",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0a0f02",
+        "#b6f23a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "efafd933353c56ed2ca26eff45db3aaeea1466cf870f72d7cd4854d668243d1c",
+      "documentPath": "social/published/efafd933353c56ed2ca26eff45db3aaeea1466cf870f72d7cd4854d668243d1c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-ocean-landscape",
+      "name": "Tournament poster (landscape)",
+      "description": "A cool poster-style tournament announcement. Landscape layout.",
+      "category": "event",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "c46739b80266e3206639af9b999d43bf28b2010921c6087eafa9ec72ce6c1fbe",
+      "documentPath": "social/published/c46739b80266e3206639af9b999d43bf28b2010921c6087eafa9ec72ce6c1fbe.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-ocean-portrait",
+      "name": "Tournament poster (portrait)",
+      "description": "A cool poster-style tournament announcement. Portrait layout.",
+      "category": "event",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "0e9dc6addaf5e47482db8482bce03b3ba59560db6c30aaf297f7ce40b8b055c9",
+      "documentPath": "social/published/0e9dc6addaf5e47482db8482bce03b3ba59560db6c30aaf297f7ce40b8b055c9.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-ocean-square",
+      "name": "Tournament poster (square)",
+      "description": "A cool poster-style tournament announcement. Square layout.",
+      "category": "event",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4ee0382d422ff04ce154ea86371df834f1a4f1f521a35c7d4dd8b1008b3aeb0f",
+      "documentPath": "social/published/4ee0382d422ff04ce154ea86371df834f1a4f1f521a35c7d4dd8b1008b3aeb0f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-ocean-story",
+      "name": "Tournament poster (story)",
+      "description": "A cool poster-style tournament announcement. Story layout.",
+      "category": "event",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4a88d02709ea7301a7bbce0bc7d9ea4a56ede7b1ea615b241ca1a6c47b267fb8",
+      "documentPath": "social/published/4a88d02709ea7301a7bbce0bc7d9ea4a56ede7b1ea615b241ca1a6c47b267fb8.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-sunrise-landscape",
+      "name": "Tournament announcement (landscape)",
+      "description": "The tournament logo and name, large, with the event and its status. Landscape layout.",
+      "category": "event",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "990521f5498a7a5cd42a437ee1573c1b9f94cc71aa14c2eea25c24520b645ffe",
+      "documentPath": "social/published/990521f5498a7a5cd42a437ee1573c1b9f94cc71aa14c2eea25c24520b645ffe.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-sunrise-portrait",
+      "name": "Tournament announcement (portrait)",
+      "description": "The tournament logo and name, large, with the event and its status. Portrait layout.",
+      "category": "event",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8326f7a7d99b50c756d493f5a4513c26126cd00cc0632a5aa09b78afea98f049",
+      "documentPath": "social/published/8326f7a7d99b50c756d493f5a4513c26126cd00cc0632a5aa09b78afea98f049.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-sunrise-square",
+      "name": "Tournament announcement (square)",
+      "description": "The tournament logo and name, large, with the event and its status. Square layout.",
+      "category": "event",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "13c4e3224641814c33068425c02b1ed0022d218cbc2292f2734cf66801853dcf",
+      "documentPath": "social/published/13c4e3224641814c33068425c02b1ed0022d218cbc2292f2734cf66801853dcf.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-announce-sunrise-story",
+      "name": "Tournament announcement (story)",
+      "description": "The tournament logo and name, large, with the event and its status. Story layout.",
+      "category": "event",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "143ebe95b758c4730d128fb03d984f4bd549ae3f7d8d52fb8f3ca8b669ee080e",
+      "documentPath": "social/published/143ebe95b758c4730d128fb03d984f4bd549ae3f7d8d52fb8f3ca8b669ee080e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-bracket-full-graphite-landscape",
+      "name": "Bracket results (landscape)",
+      "description": "A neutral, dense full bracket for results. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "060b888ee9c480b370beb063a239e99126a43bb68fa0bf0d02ab4eb65ced2fe5",
+      "documentPath": "social/published/060b888ee9c480b370beb063a239e99126a43bb68fa0bf0d02ab4eb65ced2fe5.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-graphite-portrait",
+      "name": "Bracket results (portrait)",
+      "description": "A neutral, dense full bracket for results. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "89138c6ca86c3e5bf5cfd269085d2ead0a28a555023b366691caba50da101e6e",
+      "documentPath": "social/published/89138c6ca86c3e5bf5cfd269085d2ead0a28a555023b366691caba50da101e6e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-graphite-square",
+      "name": "Bracket results (square)",
+      "description": "A neutral, dense full bracket for results. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "7d32a755c8dbc92be432ed94083fe8dfb2efc2c04419be083928d509d21bd152",
+      "documentPath": "social/published/7d32a755c8dbc92be432ed94083fe8dfb2efc2c04419be083928d509d21bd152.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-graphite-story",
+      "name": "Bracket results (story)",
+      "description": "A neutral, dense full bracket for results. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "5796fa1f4ac831d16a3c259e5ec9bac6401d820b7dfec4ee4a5ecf9947818c93",
+      "documentPath": "social/published/5796fa1f4ac831d16a3c259e5ec9bac6401d820b7dfec4ee4a5ecf9947818c93.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-landscape",
+      "name": "Full bracket (landscape)",
+      "description": "The whole knockout bracket with tournament branding and live status. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "6184ad188fd23f064a4f0ff70bd17a66b1273568d5b767e6a48140b6f8bd93d3",
+      "documentPath": "social/published/6184ad188fd23f064a4f0ff70bd17a66b1273568d5b767e6a48140b6f8bd93d3.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-portrait",
+      "name": "Full bracket (portrait)",
+      "description": "The whole knockout bracket with tournament branding and live status. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "05ad818c1f5867fa1d7c5ee29c79624f53c3c17a1ffb2369c4a791d192b804ee",
+      "documentPath": "social/published/05ad818c1f5867fa1d7c5ee29c79624f53c3c17a1ffb2369c4a791d192b804ee.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-square",
+      "name": "Full bracket (square)",
+      "description": "The whole knockout bracket with tournament branding and live status. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "03e795c420093d345463af1b6bee77caf186869c2673a098bdbee8fcefdcaea3",
+      "documentPath": "social/published/03e795c420093d345463af1b6bee77caf186869c2673a098bdbee8fcefdcaea3.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-bracket-full-story",
+      "name": "Full bracket (story)",
+      "description": "The whole knockout bracket with tournament branding and live status. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "803088bd2e2348c5a1309981027ed2889e93415a9ebef86782c9fcacde7d927d",
+      "documentPath": "social/published/803088bd2e2348c5a1309981027ed2889e93415a9ebef86782c9fcacde7d927d.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-champion-confetti-landscape",
+      "name": "Champion confetti (landscape)",
+      "description": "A celebratory champion card over drifting gold confetti, with the tournament logo, name and event. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8b51f84df523e91e2d26750b650752e671dbba8e6140983de16db0e2d84940d1",
+      "documentPath": "social/published/8b51f84df523e91e2d26750b650752e671dbba8e6140983de16db0e2d84940d1.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-confetti-portrait",
+      "name": "Champion confetti (portrait)",
+      "description": "A celebratory champion card over drifting gold confetti, with the tournament logo, name and event. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "c8951e6eb030c1eb464519ef22a29dc53e16916e4093fce43044abc8d0a37688",
+      "documentPath": "social/published/c8951e6eb030c1eb464519ef22a29dc53e16916e4093fce43044abc8d0a37688.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-confetti-square",
+      "name": "Champion confetti (square)",
+      "description": "A celebratory champion card over drifting gold confetti, with the tournament logo, name and event. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "489f91872683b641f847c9751e794c59539d4cdcad4fae167cd37b844c5c85ec",
+      "documentPath": "social/published/489f91872683b641f847c9751e794c59539d4cdcad4fae167cd37b844c5c85ec.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-confetti-story",
+      "name": "Champion confetti (story)",
+      "description": "A celebratory champion card over drifting gold confetti, with the tournament logo, name and event. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "86898a67916da9696368f0ab65eb1e2bed43923494cc1396518681baea46dc18",
+      "documentPath": "social/published/86898a67916da9696368f0ab65eb1e2bed43923494cc1396518681baea46dc18.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-final-verdict-landscape",
+      "name": "Final verdict (landscape)",
+      "description": "Champion and runner-up in two weighted panels across a gold finals seam. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "06054244add51eb02efa9e03e1cc2dca0b88bea4f78eab0f7bc406c3580421b5",
+      "documentPath": "social/published/06054244add51eb02efa9e03e1cc2dca0b88bea4f78eab0f7bc406c3580421b5.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-final-verdict-portrait",
+      "name": "Final verdict (portrait)",
+      "description": "Champion and runner-up in two weighted panels across a gold finals seam. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "10bcf3395145a2eabf4dab2edbbf60b855999f9ef1ea26c511f5917e23e6f49d",
+      "documentPath": "social/published/10bcf3395145a2eabf4dab2edbbf60b855999f9ef1ea26c511f5917e23e6f49d.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-final-verdict-square",
+      "name": "Final verdict (square)",
+      "description": "Champion and runner-up in two weighted panels across a gold finals seam. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8172c7f0849d2a7ac8e7cf055420961b380f93bfde40dfe74bf2b34bc2fc8c97",
+      "documentPath": "social/published/8172c7f0849d2a7ac8e7cf055420961b380f93bfde40dfe74bf2b34bc2fc8c97.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-final-verdict-story",
+      "name": "Final verdict (story)",
+      "description": "Champion and runner-up in two weighted panels across a gold finals seam. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "f3950a451097adb2c6d893742df36b343761a186a9b6d0654eff1b3a7e98b370",
+      "documentPath": "social/published/f3950a451097adb2c6d893742df36b343761a186a9b6d0654eff1b3a7e98b370.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-ribbon-landscape",
+      "name": "Champion ribbon band (landscape)",
+      "description": "Gold ribbons above and the champion in a solid band below, headed by the tournament logo and name. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "fd4f4fdef0c0a782470b8958ebf751cb910dac1672b051c06b2ea2d7a601216e",
+      "documentPath": "social/published/fd4f4fdef0c0a782470b8958ebf751cb910dac1672b051c06b2ea2d7a601216e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-ribbon-portrait",
+      "name": "Champion ribbon band (portrait)",
+      "description": "Gold ribbons above and the champion in a solid band below, headed by the tournament logo and name. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "0391a81640303909210cd173ade28c5aefe774aa4ea7366e781ab9aa744a6d7c",
+      "documentPath": "social/published/0391a81640303909210cd173ade28c5aefe774aa4ea7366e781ab9aa744a6d7c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-ribbon-square",
+      "name": "Champion ribbon band (square)",
+      "description": "Gold ribbons above and the champion in a solid band below, headed by the tournament logo and name. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d4d55e87d4c3209c08e2f625f2df3367e2d07f06ff249b93f0c00995ef0bccec",
+      "documentPath": "social/published/d4d55e87d4c3209c08e2f625f2df3367e2d07f06ff249b93f0c00995ef0bccec.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-ribbon-story",
+      "name": "Champion ribbon band (story)",
+      "description": "Gold ribbons above and the champion in a solid band below, headed by the tournament logo and name. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "046dee2bd41d4e3b2c49a395b5d3870958ae782c78e689154535343255602d20",
+      "documentPath": "social/published/046dee2bd41d4e3b2c49a395b5d3870958ae782c78e689154535343255602d20.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-royal-landscape",
+      "name": "Champion royal editorial (landscape)",
+      "description": "A serif, left-aligned champion announcement on royal purple, with a gold rule and runner-up credit. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "0c65a392d1cb62bafa877b2945ed1fcec205f862bd568b321e5f1160adada98b",
+      "documentPath": "social/published/0c65a392d1cb62bafa877b2945ed1fcec205f862bd568b321e5f1160adada98b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-royal-portrait",
+      "name": "Champion royal editorial (portrait)",
+      "description": "A serif, left-aligned champion announcement on royal purple, with a gold rule and runner-up credit. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "eae88224c6e6c7aed5fce0fc1a975f229c77fae833c3b8e81460e70e13e7a5e3",
+      "documentPath": "social/published/eae88224c6e6c7aed5fce0fc1a975f229c77fae833c3b8e81460e70e13e7a5e3.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-royal-square",
+      "name": "Champion royal editorial (square)",
+      "description": "A serif, left-aligned champion announcement on royal purple, with a gold rule and runner-up credit. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "e475c7a0b5fc5dfbcbcb3bac84f5b70cf62827ac70e1b044e8e23fbf296e20b3",
+      "documentPath": "social/published/e475c7a0b5fc5dfbcbcb3bac84f5b70cf62827ac70e1b044e8e23fbf296e20b3.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-royal-story",
+      "name": "Champion royal editorial (story)",
+      "description": "A serif, left-aligned champion announcement on royal purple, with a gold rule and runner-up credit. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "1cc86b97371bd1eab22e6c5259e750928d3926fd01a80a39203b6b9cc1809e0b",
+      "documentPath": "social/published/1cc86b97371bd1eab22e6c5259e750928d3926fd01a80a39203b6b9cc1809e0b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-arena-landscape",
+      "name": "Arena result (landscape)",
+      "description": "A hard-hitting red champion and runner-up card for the end of a big final. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "5f776941d5dc9989f72b389136f43822747292cf17ae447e1a01b5b04b9e8ef0",
+      "documentPath": "social/published/5f776941d5dc9989f72b389136f43822747292cf17ae447e1a01b5b04b9e8ef0.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-arena-portrait",
+      "name": "Arena result (portrait)",
+      "description": "A hard-hitting red champion and runner-up card for the end of a big final. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "97234275fb2dc4e28b1214fec6b7260545484e757b1080e2aa42a5dde361575f",
+      "documentPath": "social/published/97234275fb2dc4e28b1214fec6b7260545484e757b1080e2aa42a5dde361575f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-arena-square",
+      "name": "Arena result (square)",
+      "description": "A hard-hitting red champion and runner-up card for the end of a big final. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "455ebcf8f1f59fedd2000d9dff76233f8dd167da6dc9a6ec704f2eed25d7878a",
+      "documentPath": "social/published/455ebcf8f1f59fedd2000d9dff76233f8dd167da6dc9a6ec704f2eed25d7878a.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-arena-story",
+      "name": "Arena result (story)",
+      "description": "A hard-hitting red champion and runner-up card for the end of a big final. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4de67c7a6ce6bab7afba9944096598f3aa6a0a4d691663e8160813eb649e062a",
+      "documentPath": "social/published/4de67c7a6ce6bab7afba9944096598f3aa6a0a4d691663e8160813eb649e062a.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-night-landscape",
+      "name": "Finals night result (landscape)",
+      "description": "The final's winner and finalist under converging stage beams, with tournament branding. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "6e5ae9dc1bf37a705b2a00a01b375f11f208f171e21dcaf5fa73816f2cecc0a2",
+      "documentPath": "social/published/6e5ae9dc1bf37a705b2a00a01b375f11f208f171e21dcaf5fa73816f2cecc0a2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-night-portrait",
+      "name": "Finals night result (portrait)",
+      "description": "The final's winner and finalist under converging stage beams, with tournament branding. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "7554bfddcc773b233823e61a6f1057dcbd80c95c966a916d6d75f03324615d54",
+      "documentPath": "social/published/7554bfddcc773b233823e61a6f1057dcbd80c95c966a916d6d75f03324615d54.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-night-square",
+      "name": "Finals night result (square)",
+      "description": "The final's winner and finalist under converging stage beams, with tournament branding. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "5b4396282d13a5070e4a16efa486b73fc6aa50c45c4bbfaf6f2a6b2a0262fdbb",
+      "documentPath": "social/published/5b4396282d13a5070e4a16efa486b73fc6aa50c45c4bbfaf6f2a6b2a0262fdbb.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-runner-up-night-story",
+      "name": "Finals night result (story)",
+      "description": "The final's winner and finalist under converging stage beams, with tournament branding. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "82dcdd6a49c416269dcdbd181f1f0a8e372fd109bd46a775943e8b6b4677d71a",
+      "documentPath": "social/published/82dcdd6a49c416269dcdbd181f1f0a8e372fd109bd46a775943e8b6b4677d71a.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-spotlight-landscape",
+      "name": "Champion spotlight (landscape)",
+      "description": "The event champion under a gold spotlight, with the tournament logo and name above and the runner-up below. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "394c97eb6ef7652d36bf67df1f2544a01ab2ef54493f76920be526017ee01c2f",
+      "documentPath": "social/published/394c97eb6ef7652d36bf67df1f2544a01ab2ef54493f76920be526017ee01c2f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-spotlight-portrait",
+      "name": "Champion spotlight (portrait)",
+      "description": "The event champion under a gold spotlight, with the tournament logo and name above and the runner-up below. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "1bf090a0ee05d865e50fdf7a318f1f5a0b72502a8a57fd60c0ff0a7d17c9562a",
+      "documentPath": "social/published/1bf090a0ee05d865e50fdf7a318f1f5a0b72502a8a57fd60c0ff0a7d17c9562a.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-spotlight-square",
+      "name": "Champion spotlight (square)",
+      "description": "The event champion under a gold spotlight, with the tournament logo and name above and the runner-up below. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "2638131d76ef6874e8a66b7e74bf7f6d69888bb283f38af4259e76e927f96907",
+      "documentPath": "social/published/2638131d76ef6874e8a66b7e74bf7f6d69888bb283f38af4259e76e927f96907.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-champion-spotlight-story",
+      "name": "Champion spotlight (story)",
+      "description": "The event champion under a gold spotlight, with the tournament logo and name above and the runner-up below. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "94b3b74ac3a63545570308ed0d5debd4cc7bacbcc3ad0e901c1a030411228c1a",
+      "documentPath": "social/published/94b3b74ac3a63545570308ed0d5debd4cc7bacbcc3ad0e901c1a030411228c1a.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
       "id": "starter-event-courtline",
       "name": "Event courtline",
       "description": "A wide event cover with open court-line geometry, large event naming, and a contrasting date rail.",
@@ -35,6 +1251,2670 @@
       "published": true,
       "contentHash": "93742337a6df0bf6f9594f2a30fc54443681dc4abeb2c6b43448b78fff2c87ec",
       "documentPath": "social/published/93742337a6df0bf6f9594f2a30fc54443681dc4abeb2c6b43448b78fff2c87ec.json"
+    },
+    {
+      "id": "starter-event-draw-bracket-landscape",
+      "name": "Bracket draw reveal (landscape)",
+      "description": "Reveal the knockout draw with a shutter-cut red title over the full bracket. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "12fd541b155b981b1630867d27297093fc2baf10f0591f5c96ac3b88061943d6",
+      "documentPath": "social/published/12fd541b155b981b1630867d27297093fc2baf10f0591f5c96ac3b88061943d6.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-bracket-portrait",
+      "name": "Bracket draw reveal (portrait)",
+      "description": "Reveal the knockout draw with a shutter-cut red title over the full bracket. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8cb92b67bc6047991b1a6d7318d54b9a0d6cab35e729c7d93575e8bb286acd8f",
+      "documentPath": "social/published/8cb92b67bc6047991b1a6d7318d54b9a0d6cab35e729c7d93575e8bb286acd8f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-bracket-square",
+      "name": "Bracket draw reveal (square)",
+      "description": "Reveal the knockout draw with a shutter-cut red title over the full bracket. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "ed05779815eb2e882e45eabb4ffd36135d7466f1ba09517cd13c3709ba595a42",
+      "documentPath": "social/published/ed05779815eb2e882e45eabb4ffd36135d7466f1ba09517cd13c3709ba595a42.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-bracket-story",
+      "name": "Bracket draw reveal (story)",
+      "description": "Reveal the knockout draw with a shutter-cut red title over the full bracket. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d37ca0ed1e7bfeaffde7b3bdb5cb4b5e30376833618d225662b19bfa1a6d2c58",
+      "documentPath": "social/published/d37ca0ed1e7bfeaffde7b3bdb5cb4b5e30376833618d225662b19bfa1a6d2c58.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-groups-landscape",
+      "name": "Group draw reveal (landscape)",
+      "description": "Reveal the group draw with a dramatic purple title over every group. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "74b439f6224a2d5e042f01e495a47fec0c07acc65d6f916bac0e248763d51947",
+      "documentPath": "social/published/74b439f6224a2d5e042f01e495a47fec0c07acc65d6f916bac0e248763d51947.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-draw-groups-portrait",
+      "name": "Group draw reveal (portrait)",
+      "description": "Reveal the group draw with a dramatic purple title over every group. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "78463debca93f8f76c7bb104500451e1080772164cfcba6038af66f828d069b6",
+      "documentPath": "social/published/78463debca93f8f76c7bb104500451e1080772164cfcba6038af66f828d069b6.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-draw-groups-square",
+      "name": "Group draw reveal (square)",
+      "description": "Reveal the group draw with a dramatic purple title over every group. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "ca8478189e2d43025f305eb7f0a85efb577958328685fd00576ceebb82b172bc",
+      "documentPath": "social/published/ca8478189e2d43025f305eb7f0a85efb577958328685fd00576ceebb82b172bc.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-draw-groups-story",
+      "name": "Group draw reveal (story)",
+      "description": "Reveal the group draw with a dramatic purple title over every group. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "2fa806d2afb0ec63769abc12854333d437da5603a9b568ebe461012752e6e8af",
+      "documentPath": "social/published/2fa806d2afb0ec63769abc12854333d437da5603a9b568ebe461012752e6e8af.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-draw-orbit-landscape",
+      "name": "Draw is made (landscape)",
+      "description": "A teal \"draw made\" board over the whole bracket. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a4bb3262ce2e3a75eda31a580d2fe76d757702f6517a89e3c11427e7a2916f7c",
+      "documentPath": "social/published/a4bb3262ce2e3a75eda31a580d2fe76d757702f6517a89e3c11427e7a2916f7c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-orbit-portrait",
+      "name": "Draw is made (portrait)",
+      "description": "A teal \"draw made\" board over the whole bracket. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "6503363ac71f0acbf2374f43445f73b17d56c1ed6d78a23959ae2abf20ee9366",
+      "documentPath": "social/published/6503363ac71f0acbf2374f43445f73b17d56c1ed6d78a23959ae2abf20ee9366.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-orbit-square",
+      "name": "Draw is made (square)",
+      "description": "A teal \"draw made\" board over the whole bracket. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "652a0485c230742123ba81be14652c86b0eeffdd83dd4d6086ac51e4e705fd2c",
+      "documentPath": "social/published/652a0485c230742123ba81be14652c86b0eeffdd83dd4d6086ac51e4e705fd2c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-draw-orbit-story",
+      "name": "Draw is made (story)",
+      "description": "A teal \"draw made\" board over the whole bracket. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "2eea448d5bf8dc7f59c29dc690fcc331be32aad74a1c6c0f5f3f91b92270a2bc",
+      "documentPath": "social/published/2eea448d5bf8dc7f59c29dc690fcc331be32aad74a1c6c0f5f3f91b92270a2bc.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-night-landscape",
+      "name": "Finals night (landscape)",
+      "description": "A stage-lit finals night preview of the final from the bracket. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "168d70e3adab551bd2aa07b54da511128038f1a892964c6bf62e6e2b49135caf",
+      "documentPath": "social/published/168d70e3adab551bd2aa07b54da511128038f1a892964c6bf62e6e2b49135caf.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-night-portrait",
+      "name": "Finals night (portrait)",
+      "description": "A stage-lit finals night preview of the final from the bracket. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "b1476dae50b5fe4be9c9918ca7ed9f047352708c6287a06c5544f2b3ff175c89",
+      "documentPath": "social/published/b1476dae50b5fe4be9c9918ca7ed9f047352708c6287a06c5544f2b3ff175c89.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-night-square",
+      "name": "Finals night (square)",
+      "description": "A stage-lit finals night preview of the final from the bracket. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "3c2a2d0012b465807b4c5bed4a96244a6c75ddefd9a93e343f320c8b71872dcf",
+      "documentPath": "social/published/3c2a2d0012b465807b4c5bed4a96244a6c75ddefd9a93e343f320c8b71872dcf.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-night-story",
+      "name": "Finals night (story)",
+      "description": "A stage-lit finals night preview of the final from the bracket. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "5e7ff5a98004a528c12de485591124253dc1b4ad22190048309a30673c39b689",
+      "documentPath": "social/published/5e7ff5a98004a528c12de485591124253dc1b4ad22190048309a30673c39b689.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-preview-landscape",
+      "name": "The final (landscape)",
+      "description": "The final's two sides from the bracket, under a large title. Needs the draw made; sides fill in as they qualify. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8adaa3ec5d54bbb66763a7157997dfaae2dbec04390e97d15343d229f843dccb",
+      "documentPath": "social/published/8adaa3ec5d54bbb66763a7157997dfaae2dbec04390e97d15343d229f843dccb.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-preview-portrait",
+      "name": "The final (portrait)",
+      "description": "The final's two sides from the bracket, under a large title. Needs the draw made; sides fill in as they qualify. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "bbf34b5031815166ea41bfd027014190993da0c94226ee88e87d832624f9b973",
+      "documentPath": "social/published/bbf34b5031815166ea41bfd027014190993da0c94226ee88e87d832624f9b973.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-preview-square",
+      "name": "The final (square)",
+      "description": "The final's two sides from the bracket, under a large title. Needs the draw made; sides fill in as they qualify. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "25034a07181646cb306bf6a09342c849ed1ba876c1e8d672d6ae4218dc408997",
+      "documentPath": "social/published/25034a07181646cb306bf6a09342c849ed1ba876c1e8d672d6ae4218dc408997.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-finals-preview-story",
+      "name": "The final (story)",
+      "description": "The final's two sides from the bracket, under a large title. Needs the draw made; sides fill in as they qualify. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "93ea530755717b42489b644e844a10aa1828f146f7051b988f5173aec03d7c14",
+      "documentPath": "social/published/93ea530755717b42489b644e844a10aa1828f146f7051b988f5173aec03d7c14.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-clean-landscape",
+      "name": "Group table clean (landscape)",
+      "description": "A light, editorial group table with dark type. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "71b7da840efa7fee942cb50dea0d1f7d2f5401efd00b8cda3743e7c6fdb8aae1",
+      "documentPath": "social/published/71b7da840efa7fee942cb50dea0d1f7d2f5401efd00b8cda3743e7c6fdb8aae1.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-clean-portrait",
+      "name": "Group table clean (portrait)",
+      "description": "A light, editorial group table with dark type. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "bdd2d2a89717d55172e0980496fbb9a4b06da576d5ac5d733cce9b912d25cd26",
+      "documentPath": "social/published/bdd2d2a89717d55172e0980496fbb9a4b06da576d5ac5d733cce9b912d25cd26.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-clean-square",
+      "name": "Group table clean (square)",
+      "description": "A light, editorial group table with dark type. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "7f758538fc29ec055a79db2699b86dd926f1d1f1ed2f91242900f8971e8177f6",
+      "documentPath": "social/published/7f758538fc29ec055a79db2699b86dd926f1d1f1ed2f91242900f8971e8177f6.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-clean-story",
+      "name": "Group table clean (story)",
+      "description": "A light, editorial group table with dark type. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "4fbaf7bc8694de4e89da41d213c7facef27a18b60c25e0fccbff20bfcf4511a4",
+      "documentPath": "social/published/4fbaf7bc8694de4e89da41d213c7facef27a18b60c25e0fccbff20bfcf4511a4.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-glass-landscape",
+      "name": "Group table glass (landscape)",
+      "description": "A neutral graphite group table with a frosted panel, for results days. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "97fc7517fd73299c823a1b8235a3cf7a4e71b6543ca5b47d81ee34e02f0908f5",
+      "documentPath": "social/published/97fc7517fd73299c823a1b8235a3cf7a4e71b6543ca5b47d81ee34e02f0908f5.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-glass-portrait",
+      "name": "Group table glass (portrait)",
+      "description": "A neutral graphite group table with a frosted panel, for results days. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "f33718f710f374e928bb304a3d29da567300f7d15a114465db3ad8d8d80eaab9",
+      "documentPath": "social/published/f33718f710f374e928bb304a3d29da567300f7d15a114465db3ad8d8d80eaab9.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-glass-square",
+      "name": "Group table glass (square)",
+      "description": "A neutral graphite group table with a frosted panel, for results days. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "59575d9de82fc38dd8220efa18dfbaa2c06a0e303095b30eb94bef00569e40db",
+      "documentPath": "social/published/59575d9de82fc38dd8220efa18dfbaa2c06a0e303095b30eb94bef00569e40db.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-glass-story",
+      "name": "Group table glass (story)",
+      "description": "A neutral graphite group table with a frosted panel, for results days. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "dba6c1445f9613a49b66c2323b5d4f938d5462cc1f7f8b88499d1a191d660d6d",
+      "documentPath": "social/published/dba6c1445f9613a49b66c2323b5d4f938d5462cc1f7f8b88499d1a191d660d6d.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-landscape",
+      "name": "Group standings (landscape)",
+      "description": "One group's live table with the group name, tournament logo and event. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "044556d2ad1ceab7796044039a4595c15906cafe4d6752e612d58141649d750f",
+      "documentPath": "social/published/044556d2ad1ceab7796044039a4595c15906cafe4d6752e612d58141649d750f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-portrait",
+      "name": "Group standings (portrait)",
+      "description": "One group's live table with the group name, tournament logo and event. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "5891d5e980ff19fa9cb635ebd152a24981eeb3b9b714d73f0501c4df77f3d653",
+      "documentPath": "social/published/5891d5e980ff19fa9cb635ebd152a24981eeb3b9b714d73f0501c4df77f3d653.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-square",
+      "name": "Group standings (square)",
+      "description": "One group's live table with the group name, tournament logo and event. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "7202505c73100acbc5c42167b112a06bfe7e29a7d0080f6e7bda6779c3df5a29",
+      "documentPath": "social/published/7202505c73100acbc5c42167b112a06bfe7e29a7d0080f6e7bda6779c3df5a29.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-group-standings-story",
+      "name": "Group standings (story)",
+      "description": "One group's live table with the group name, tournament logo and event. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "cdc1cd6ef5fd872928c380ede65f3817166f9d50451132d8de8fe33922066ce7",
+      "documentPath": "social/published/cdc1cd6ef5fd872928c380ede65f3817166f9d50451132d8de8fe33922066ce7.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-grid-landscape",
+      "name": "Groups A to D (landscape)",
+      "description": "The first four groups side by side, one live table each. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "9194f445ef71d9a976a3178174ae82ff43f1c259266e19e14731afd2994cba4c",
+      "documentPath": "social/published/9194f445ef71d9a976a3178174ae82ff43f1c259266e19e14731afd2994cba4c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-grid-portrait",
+      "name": "Groups A to D (portrait)",
+      "description": "The first four groups side by side, one live table each. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4169289ddf7b465a32933fcd40d9cfaa586ff4080d869f3ff6559c72ffe0bbe2",
+      "documentPath": "social/published/4169289ddf7b465a32933fcd40d9cfaa586ff4080d869f3ff6559c72ffe0bbe2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-grid-square",
+      "name": "Groups A to D (square)",
+      "description": "The first four groups side by side, one live table each. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "bbbcc820e307889b582b41a73d81d826f289ee22b05be8a3b754a9699bec4bad",
+      "documentPath": "social/published/bbbcc820e307889b582b41a73d81d826f289ee22b05be8a3b754a9699bec4bad.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-grid-story",
+      "name": "Groups A to D (story)",
+      "description": "The first four groups side by side, one live table each. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "513857af236cbfcc88b7b209837241ecb5748daeed067b64088a3675d6d3fe99",
+      "documentPath": "social/published/513857af236cbfcc88b7b209837241ecb5748daeed067b64088a3675d6d3fe99.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-overview-landscape",
+      "name": "All groups (landscape)",
+      "description": "Every group of the event in one live table view. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "1e144fafc9d75c73c2e29e1495a04f27fbfa6efd0686bcf904cd61298ff5b5a3",
+      "documentPath": "social/published/1e144fafc9d75c73c2e29e1495a04f27fbfa6efd0686bcf904cd61298ff5b5a3.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-overview-portrait",
+      "name": "All groups (portrait)",
+      "description": "Every group of the event in one live table view. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "f8139ea46f95a13145e922b8057627c459b2b07cc62cf19059bb3a79e1f51d98",
+      "documentPath": "social/published/f8139ea46f95a13145e922b8057627c459b2b07cc62cf19059bb3a79e1f51d98.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-overview-square",
+      "name": "All groups (square)",
+      "description": "Every group of the event in one live table view. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "e93e4d01df14da35ef01f26724efedf17ddc3d2a8dd26e2d00dabef51903fa3b",
+      "documentPath": "social/published/e93e4d01df14da35ef01f26724efedf17ddc3d2a8dd26e2d00dabef51903fa3b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-overview-story",
+      "name": "All groups (story)",
+      "description": "Every group of the event in one live table view. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "33c16dea128f640095eaaa2dfd3e849d2fdaa6a669d66d8c552fc7d8f4037fab",
+      "documentPath": "social/published/33c16dea128f640095eaaa2dfd3e849d2fdaa6a669d66d8c552fc7d8f4037fab.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-sunset-landscape",
+      "name": "Group stage weekend (landscape)",
+      "description": "A warm weekend group stage card for one group. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "657c413e0dc07f88f4aab3fcb0b4c1cae80e4116ac17fe44348c5dcdaf7a4d3f",
+      "documentPath": "social/published/657c413e0dc07f88f4aab3fcb0b4c1cae80e4116ac17fe44348c5dcdaf7a4d3f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-sunset-portrait",
+      "name": "Group stage weekend (portrait)",
+      "description": "A warm weekend group stage card for one group. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "062530eec62e0071bc254057d6913c5c359d1efee0d72d87fad669aa3c00a424",
+      "documentPath": "social/published/062530eec62e0071bc254057d6913c5c359d1efee0d72d87fad669aa3c00a424.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-sunset-square",
+      "name": "Group stage weekend (square)",
+      "description": "A warm weekend group stage card for one group. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4fdf981bea33f359486621900e8374bbb15573e232a0164e3d09a03f46cee4a1",
+      "documentPath": "social/published/4fdf981bea33f359486621900e8374bbb15573e232a0164e3d09a03f46cee4a1.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-groups-sunset-story",
+      "name": "Group stage weekend (story)",
+      "description": "A warm weekend group stage card for one group. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "873a431705d83791baa5375581b14f5118e7ad5697a66ceef5963f3dce66f4b1",
+      "documentPath": "social/published/873a431705d83791baa5375581b14f5118e7ad5697a66ceef5963f3dce66f4b1.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-next-round-landscape",
+      "name": "Next round line-up (landscape)",
+      "description": "The current round's line-up from the bracket, titled for what comes next. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "18ce456e6f38b9b610ee56dd670d12bee164e7e3a4dfc292b6aeeb715d5ab36d",
+      "documentPath": "social/published/18ce456e6f38b9b610ee56dd670d12bee164e7e3a4dfc292b6aeeb715d5ab36d.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-next-round-portrait",
+      "name": "Next round line-up (portrait)",
+      "description": "The current round's line-up from the bracket, titled for what comes next. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "6c3910f3b4ed516fda323a10df8d56ebf4bab5cbbd23ac2044f98ab18ff38276",
+      "documentPath": "social/published/6c3910f3b4ed516fda323a10df8d56ebf4bab5cbbd23ac2044f98ab18ff38276.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-next-round-square",
+      "name": "Next round line-up (square)",
+      "description": "The current round's line-up from the bracket, titled for what comes next. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "9aff705731fae0354ba7a964986cda12bb6c15497149d62cc54c2d7d2665caa5",
+      "documentPath": "social/published/9aff705731fae0354ba7a964986cda12bb6c15497149d62cc54c2d7d2665caa5.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-next-round-story",
+      "name": "Next round line-up (story)",
+      "description": "The current round's line-up from the bracket, titled for what comes next. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "befc7cafd3172c6b397ecb124223946b8951860379dbef6f26c13aa04a0ea72b",
+      "documentPath": "social/published/befc7cafd3172c6b397ecb124223946b8951860379dbef6f26c13aa04a0ea72b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-podium-clean-landscape",
+      "name": "Clean podium (landscape)",
+      "description": "A bright, minimal two-step podium with dark type. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "d74b3e8d26c939d73731007f8d500839eb634d6700b6ad054cdc4ac352093ddf",
+      "documentPath": "social/published/d74b3e8d26c939d73731007f8d500839eb634d6700b6ad054cdc4ac352093ddf.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-clean-portrait",
+      "name": "Clean podium (portrait)",
+      "description": "A bright, minimal two-step podium with dark type. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "4d8c894b2d4fbe2c46d370fc14e70d4cc7d734ceb69819584f7ce316b86febb7",
+      "documentPath": "social/published/4d8c894b2d4fbe2c46d370fc14e70d4cc7d734ceb69819584f7ce316b86febb7.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-clean-square",
+      "name": "Clean podium (square)",
+      "description": "A bright, minimal two-step podium with dark type. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "4b9baeb6789cce9f03a956e47516f922d3c21f5606e5c57b62d04b60796d5684",
+      "documentPath": "social/published/4b9baeb6789cce9f03a956e47516f922d3c21f5606e5c57b62d04b60796d5684.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-clean-story",
+      "name": "Clean podium (story)",
+      "description": "A bright, minimal two-step podium with dark type. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#f6f8fc",
+        "#2b5bd7",
+        "#1b2a44"
+      ],
+      "published": true,
+      "contentHash": "e6e80b06a9d85031ad28bbc40c4684e71f7823ef11be18f991bbeb6f135c52ca",
+      "documentPath": "social/published/e6e80b06a9d85031ad28bbc40c4684e71f7823ef11be18f991bbeb6f135c52ca.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-gold-landscape",
+      "name": "Gold podium (landscape)",
+      "description": "Champion and runner-up on a two-step gold podium. Third place joins when the data has it. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "cd581295d201529fae1455302491180c28bc24c4d05539c8cb3826e5c55d221f",
+      "documentPath": "social/published/cd581295d201529fae1455302491180c28bc24c4d05539c8cb3826e5c55d221f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-gold-portrait",
+      "name": "Gold podium (portrait)",
+      "description": "Champion and runner-up on a two-step gold podium. Third place joins when the data has it. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "7f245fd9a40406ce070e8b769e5c2bd91702b4ac0a22fd5c996d060dd5bba786",
+      "documentPath": "social/published/7f245fd9a40406ce070e8b769e5c2bd91702b4ac0a22fd5c996d060dd5bba786.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-gold-square",
+      "name": "Gold podium (square)",
+      "description": "Champion and runner-up on a two-step gold podium. Third place joins when the data has it. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "5b02fdb59c39727439839ec53140dcd9b0f85509ffb6e1a3ff4a19ec469309d8",
+      "documentPath": "social/published/5b02fdb59c39727439839ec53140dcd9b0f85509ffb6e1a3ff4a19ec469309d8.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-gold-story",
+      "name": "Gold podium (story)",
+      "description": "Champion and runner-up on a two-step gold podium. Third place joins when the data has it. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "348ab6a12b3ddf173d893abd353caf316bbc270d6c2f2acfa439e181eef6d21e",
+      "documentPath": "social/published/348ab6a12b3ddf173d893abd353caf316bbc270d6c2f2acfa439e181eef6d21e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-royal-landscape",
+      "name": "Royal podium (landscape)",
+      "description": "A prestigious purple two-step podium for the champion and runner-up. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "91554857d70b3bd57413956bbdff7a3f37f2bd165e1e41c317a475af5415e109",
+      "documentPath": "social/published/91554857d70b3bd57413956bbdff7a3f37f2bd165e1e41c317a475af5415e109.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-royal-portrait",
+      "name": "Royal podium (portrait)",
+      "description": "A prestigious purple two-step podium for the champion and runner-up. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "1c63475b7b578ca4cb87836791b80f83b4a86aff6b24fff6d31df915e072110d",
+      "documentPath": "social/published/1c63475b7b578ca4cb87836791b80f83b4a86aff6b24fff6d31df915e072110d.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-royal-square",
+      "name": "Royal podium (square)",
+      "description": "A prestigious purple two-step podium for the champion and runner-up. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4acb7185178281185b808965a526ad3d409cc5b8edf0f29a26f5a5475108d513",
+      "documentPath": "social/published/4acb7185178281185b808965a526ad3d409cc5b8edf0f29a26f5a5475108d513.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-royal-story",
+      "name": "Royal podium (story)",
+      "description": "A prestigious purple two-step podium for the champion and runner-up. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "58c6947a0bb550ab7701a90d65196b29dac467cde700903088ad9887accb1845",
+      "documentPath": "social/published/58c6947a0bb550ab7701a90d65196b29dac467cde700903088ad9887accb1845.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-spotlight-landscape",
+      "name": "Spotlight podium (landscape)",
+      "description": "Navy spotlights on a two-step podium with gold and silver labels. Landscape layout.",
+      "category": "winners",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "98e2efcdfe8f7cdf3b8d248a9d86a0cbe2205ec2ad7ee5deb3f95c9f62aa751b",
+      "documentPath": "social/published/98e2efcdfe8f7cdf3b8d248a9d86a0cbe2205ec2ad7ee5deb3f95c9f62aa751b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-spotlight-portrait",
+      "name": "Spotlight podium (portrait)",
+      "description": "Navy spotlights on a two-step podium with gold and silver labels. Portrait layout.",
+      "category": "winners",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a07d5a1be51ce58e052e861a5a21567d060d2eed2858e846ffd2ddec8494602e",
+      "documentPath": "social/published/a07d5a1be51ce58e052e861a5a21567d060d2eed2858e846ffd2ddec8494602e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-spotlight-square",
+      "name": "Spotlight podium (square)",
+      "description": "Navy spotlights on a two-step podium with gold and silver labels. Square layout.",
+      "category": "winners",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "be5c8d0bdfcacdc4d3ed5e8b172f241476b17c6cedf6363332072298f9759390",
+      "documentPath": "social/published/be5c8d0bdfcacdc4d3ed5e8b172f241476b17c6cedf6363332072298f9759390.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-podium-spotlight-story",
+      "name": "Spotlight podium (story)",
+      "description": "Navy spotlights on a two-step podium with gold and silver labels. Story layout.",
+      "category": "winners",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "c03cde2a080a5372d58d90e59f4433b3963ab5f3d0f403d868f12c43fdc01a52",
+      "documentPath": "social/published/c03cde2a080a5372d58d90e59f4433b3963ab5f3d0f403d868f12c43fdc01a52.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-pools-announced-landscape",
+      "name": "Pools announced (landscape)",
+      "description": "Announce the pools and their members with a large title over the live groups. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d795d89416f833b21d42656124f533e6cba3d9d7fa0ba4d6e71b57d3882ab48f",
+      "documentPath": "social/published/d795d89416f833b21d42656124f533e6cba3d9d7fa0ba4d6e71b57d3882ab48f.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-pools-announced-portrait",
+      "name": "Pools announced (portrait)",
+      "description": "Announce the pools and their members with a large title over the live groups. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "239f6768f78deab9e5eac55078b96329252cc5b309052a9425a41bff5a17c170",
+      "documentPath": "social/published/239f6768f78deab9e5eac55078b96329252cc5b309052a9425a41bff5a17c170.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-pools-announced-square",
+      "name": "Pools announced (square)",
+      "description": "Announce the pools and their members with a large title over the live groups. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a638ca48701beaa8a2ca606915fd415170ac509f5649085dd4576147eaabb208",
+      "documentPath": "social/published/a638ca48701beaa8a2ca606915fd415170ac509f5649085dd4576147eaabb208.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-pools-announced-story",
+      "name": "Pools announced (story)",
+      "description": "Announce the pools and their members with a large title over the live groups. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#03162b",
+        "#3fb0f0",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d0d474f72f4914ace72f55b81a03fad9d06a7e1c707a592eae5c6548c29cae09",
+      "documentPath": "social/published/d0d474f72f4914ace72f55b81a03fad9d06a7e1c707a592eae5c6548c29cae09.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-recap-champion-landscape",
+      "name": "Event recap (landscape)",
+      "description": "A warm one-event recap: champion and runner-up with tournament branding. Landscape layout.",
+      "category": "recap",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "0401e40f4f4e108edd9b4c62e82ff4ef21ed0323a18e16c32233b2ad2ba1d5cc",
+      "documentPath": "social/published/0401e40f4f4e108edd9b4c62e82ff4ef21ed0323a18e16c32233b2ad2ba1d5cc.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-champion-portrait",
+      "name": "Event recap (portrait)",
+      "description": "A warm one-event recap: champion and runner-up with tournament branding. Portrait layout.",
+      "category": "recap",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "3af03950d1749f8918407b1019128f73e70a6dc081a3703f294eaac4c5a378f6",
+      "documentPath": "social/published/3af03950d1749f8918407b1019128f73e70a6dc081a3703f294eaac4c5a378f6.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-champion-square",
+      "name": "Event recap (square)",
+      "description": "A warm one-event recap: champion and runner-up with tournament branding. Square layout.",
+      "category": "recap",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "79989b69cdf54ee4cae37990e84ed1060b27ac57ccccd9df0eb649c5236c0743",
+      "documentPath": "social/published/79989b69cdf54ee4cae37990e84ed1060b27ac57ccccd9df0eb649c5236c0743.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-champion-story",
+      "name": "Event recap (story)",
+      "description": "A warm one-event recap: champion and runner-up with tournament branding. Story layout.",
+      "category": "recap",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1e0b05",
+        "#ff7a1a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "21d9f558b570d8b9d3f7f665f7d969dbafb2dba6bf5a498db74fc819e6684963",
+      "documentPath": "social/published/21d9f558b570d8b9d3f7f665f7d969dbafb2dba6bf5a498db74fc819e6684963.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-editorial-landscape",
+      "name": "Results desk (landscape)",
+      "description": "A newspaper-style results card for an event's champion and runner-up. Landscape layout.",
+      "category": "recap",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "58611a90e2a7bb34e9e3974322f2cdd009352ba036402e8f6a6a30dd3ff3bcbe",
+      "documentPath": "social/published/58611a90e2a7bb34e9e3974322f2cdd009352ba036402e8f6a6a30dd3ff3bcbe.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-editorial-portrait",
+      "name": "Results desk (portrait)",
+      "description": "A newspaper-style results card for an event's champion and runner-up. Portrait layout.",
+      "category": "recap",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "63b974efadb2832207faebc7bf8d76fb689124f8d9c7f5338f7a4b82203178e2",
+      "documentPath": "social/published/63b974efadb2832207faebc7bf8d76fb689124f8d9c7f5338f7a4b82203178e2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-editorial-square",
+      "name": "Results desk (square)",
+      "description": "A newspaper-style results card for an event's champion and runner-up. Square layout.",
+      "category": "recap",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "01a9970e98b2f156756568e334d7aa4fe30bd90a1c79524042318ce7a3868e8c",
+      "documentPath": "social/published/01a9970e98b2f156756568e334d7aa4fe30bd90a1c79524042318ce7a3868e8c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-recap-editorial-story",
+      "name": "Results desk (story)",
+      "description": "A newspaper-style results card for an event's champion and runner-up. Story layout.",
+      "category": "recap",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0e0f12",
+        "#f5c84c",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d5dea4efc137ce1b055e12194c8c7c84093354c376be71e7275bccf72fc06d40",
+      "documentPath": "social/published/d5dea4efc137ce1b055e12194c8c7c84093354c376be71e7275bccf72fc06d40.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "finalPlayed"
+      ]
+    },
+    {
+      "id": "starter-event-road-to-final-landscape",
+      "name": "Road to the final (landscape)",
+      "description": "The last three rounds of the bracket under a gold \"road to the final\" title. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "e30f79d48ba51bd63221173bc6b6fac760af9af6a1cadfa71a459af882952d3c",
+      "documentPath": "social/published/e30f79d48ba51bd63221173bc6b6fac760af9af6a1cadfa71a459af882952d3c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-road-to-final-portrait",
+      "name": "Road to the final (portrait)",
+      "description": "The last three rounds of the bracket under a gold \"road to the final\" title. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "bff5bc7ea31529bf02bd28eaca3d950b39fa608045998a034d08afc5c9ebae96",
+      "documentPath": "social/published/bff5bc7ea31529bf02bd28eaca3d950b39fa608045998a034d08afc5c9ebae96.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-road-to-final-square",
+      "name": "Road to the final (square)",
+      "description": "The last three rounds of the bracket under a gold \"road to the final\" title. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "b346c1b829da4dbcf4a6df610c263ec429c6d936b8dcbc627787e661160b5b44",
+      "documentPath": "social/published/b346c1b829da4dbcf4a6df610c263ec429c6d936b8dcbc627787e661160b5b44.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-road-to-final-story",
+      "name": "Road to the final (story)",
+      "description": "The last three rounds of the bracket under a gold \"road to the final\" title. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120e04",
+        "#d4a82a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "6df7bc9d0b9619e8fbe48858a3a644d69fa0a871aa80f81b36b905094f4be228",
+      "documentPath": "social/published/6df7bc9d0b9619e8fbe48858a3a644d69fa0a871aa80f81b36b905094f4be228.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-round-complete-landscape",
+      "name": "Round complete (landscape)",
+      "description": "Results of the current round from the bracket, marked complete with the stage. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a0e0039671e0d28f4e92bfa098b6351b83984e10d3c132764a8c4afa92cb8743",
+      "documentPath": "social/published/a0e0039671e0d28f4e92bfa098b6351b83984e10d3c132764a8c4afa92cb8743.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-round-complete-portrait",
+      "name": "Round complete (portrait)",
+      "description": "Results of the current round from the bracket, marked complete with the stage. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "c07e1cab977eebd6cd865301bf8c380e54e2647148d911945a05ce7e68a937c7",
+      "documentPath": "social/published/c07e1cab977eebd6cd865301bf8c380e54e2647148d911945a05ce7e68a937c7.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-round-complete-square",
+      "name": "Round complete (square)",
+      "description": "Results of the current round from the bracket, marked complete with the stage. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "b7299d31866fac37cb0cb38cc3e7fa29f1d60ecc42fd2d04c5b36c0cdc1ce293",
+      "documentPath": "social/published/b7299d31866fac37cb0cb38cc3e7fa29f1d60ecc42fd2d04c5b36c0cdc1ce293.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-round-complete-story",
+      "name": "Round complete (story)",
+      "description": "Results of the current round from the bracket, marked complete with the stage. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#120a24",
+        "#b89cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a947216cf06642256f65f0c50049c3c03e5eac2f2dca1d223f523ae0d9ecd1aa",
+      "documentPath": "social/published/a947216cf06642256f65f0c50049c3c03e5eac2f2dca1d223f523ae0d9ecd1aa.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-landscape",
+      "name": "Semifinal line-up (landscape)",
+      "description": "The last four and the final from the bracket, under a semifinals title. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a64e00a450374f0391d69c6f2b603e94cc8036561c24deeecd752339be8d4fd9",
+      "documentPath": "social/published/a64e00a450374f0391d69c6f2b603e94cc8036561c24deeecd752339be8d4fd9.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-portrait",
+      "name": "Semifinal line-up (portrait)",
+      "description": "The last four and the final from the bracket, under a semifinals title. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "74f2f6d1f4a70ff5bfc948c44c86e5bc6811543d01d39603e64a0370538a6ae9",
+      "documentPath": "social/published/74f2f6d1f4a70ff5bfc948c44c86e5bc6811543d01d39603e64a0370538a6ae9.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-red-landscape",
+      "name": "Last four (landscape)",
+      "description": "An intense red last-four line-up from the bracket. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "0c2790f0a638f22fd8cc3e691ef898f137c40ec06c174c9520d3fe4cb6e697f2",
+      "documentPath": "social/published/0c2790f0a638f22fd8cc3e691ef898f137c40ec06c174c9520d3fe4cb6e697f2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-red-portrait",
+      "name": "Last four (portrait)",
+      "description": "An intense red last-four line-up from the bracket. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "ba2eea6ed92fe82b1afe785e35296f1fde9e46b1027b3acd9af0afe82e1d4f5b",
+      "documentPath": "social/published/ba2eea6ed92fe82b1afe785e35296f1fde9e46b1027b3acd9af0afe82e1d4f5b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-red-square",
+      "name": "Last four (square)",
+      "description": "An intense red last-four line-up from the bracket. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "98a98ab31df1e88959952653033e0e989dba6397edc1df8efbfe38c51deb06b5",
+      "documentPath": "social/published/98a98ab31df1e88959952653033e0e989dba6397edc1df8efbfe38c51deb06b5.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-red-story",
+      "name": "Last four (story)",
+      "description": "An intense red last-four line-up from the bracket. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1a0608",
+        "#ff4d57",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "e35afe7574c7df3bf300d3f24794c0f5dd2a13e15b61f68ea4e242103657a3e2",
+      "documentPath": "social/published/e35afe7574c7df3bf300d3f24794c0f5dd2a13e15b61f68ea4e242103657a3e2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-square",
+      "name": "Semifinal line-up (square)",
+      "description": "The last four and the final from the bracket, under a semifinals title. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a60023bf326d51fa7e01d0fb527cf45a8a510d8175fe8bc57cd588a83a7ea7a8",
+      "documentPath": "social/published/a60023bf326d51fa7e01d0fb527cf45a8a510d8175fe8bc57cd588a83a7ea7a8.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-lineup-story",
+      "name": "Semifinal line-up (story)",
+      "description": "The last four and the final from the bracket, under a semifinals title. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "aeaeff0be2bb316801b87aa85fb5cbb710ba1d2d81d7e3cc5cef84167ff6ab66",
+      "documentPath": "social/published/aeaeff0be2bb316801b87aa85fb5cbb710ba1d2d81d7e3cc5cef84167ff6ab66.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-teal-landscape",
+      "name": "Semifinal split (landscape)",
+      "description": "A modern teal semifinal card split by a light seam. Landscape layout.",
+      "category": "bracket",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "7c5937a15a2f3e0252fe129fccf241686b009b6faa4e7c1be5fbecdde7f074a8",
+      "documentPath": "social/published/7c5937a15a2f3e0252fe129fccf241686b009b6faa4e7c1be5fbecdde7f074a8.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-teal-portrait",
+      "name": "Semifinal split (portrait)",
+      "description": "A modern teal semifinal card split by a light seam. Portrait layout.",
+      "category": "bracket",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d0746d1ebae4d9a7767842658fdd8ee75587b4bf54d373dea2048bc394c64b02",
+      "documentPath": "social/published/d0746d1ebae4d9a7767842658fdd8ee75587b4bf54d373dea2048bc394c64b02.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-teal-square",
+      "name": "Semifinal split (square)",
+      "description": "A modern teal semifinal card split by a light seam. Square layout.",
+      "category": "bracket",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "48d90c4bd15d2e6d560d5e34a9e8855288afab76ab8ac0d737ca52acd3a5f3fb",
+      "documentPath": "social/published/48d90c4bd15d2e6d560d5e34a9e8855288afab76ab8ac0d737ca52acd3a5f3fb.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-semifinal-teal-story",
+      "name": "Semifinal split (story)",
+      "description": "A modern teal semifinal card split by a light seam. Story layout.",
+      "category": "bracket",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#041b1e",
+        "#12c2c9",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4bb1521902d0d426ff382fb1cd33dbc6996ce28a904251ad5be633fbb1a1cb51",
+      "documentPath": "social/published/4bb1521902d0d426ff382fb1cd33dbc6996ce28a904251ad5be633fbb1a1cb51.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "drawMade"
+      ]
+    },
+    {
+      "id": "starter-event-standings-lanes-landscape",
+      "name": "Standings lanes (landscape)",
+      "description": "Fresh green standings of every group, made for club events. Landscape layout.",
+      "category": "standings",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "aae0182dc366fc375e0e73a9c5667deb48e202e95b96ff67e175a2bd1d370639",
+      "documentPath": "social/published/aae0182dc366fc375e0e73a9c5667deb48e202e95b96ff67e175a2bd1d370639.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-standings-lanes-portrait",
+      "name": "Standings lanes (portrait)",
+      "description": "Fresh green standings of every group, made for club events. Portrait layout.",
+      "category": "standings",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "c9db7eb7ced794d8cd14f4485639e7cffd9fb87c340838db235dff2b6af78f44",
+      "documentPath": "social/published/c9db7eb7ced794d8cd14f4485639e7cffd9fb87c340838db235dff2b6af78f44.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-standings-lanes-square",
+      "name": "Standings lanes (square)",
+      "description": "Fresh green standings of every group, made for club events. Square layout.",
+      "category": "standings",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "76ef69996e465c6aa1ba55d88467e134bc7387246111db8182f1452c38464377",
+      "documentPath": "social/published/76ef69996e465c6aa1ba55d88467e134bc7387246111db8182f1452c38464377.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-standings-lanes-story",
+      "name": "Standings lanes (story)",
+      "description": "Fresh green standings of every group, made for club events. Story layout.",
+      "category": "standings",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#05170d",
+        "#2fbf6a",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "4e74aa79c89d7b8b7bee8aaa15deb6ccbd8b595e920bf08af5398aa5b29c4a6a",
+      "documentPath": "social/published/4e74aa79c89d7b8b7bee8aaa15deb6ccbd8b595e920bf08af5398aa5b29c4a6a.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": [
+        "groupsDrawn"
+      ]
+    },
+    {
+      "id": "starter-event-status-live-landscape",
+      "name": "Event status (landscape)",
+      "description": "The event's live status (in progress or finished) and current stage, with tournament branding. Landscape layout.",
+      "category": "event",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a59e554e6a6972f52c2b10264375c68d34c9b5d78575f1f12a9c15e56e21717b",
+      "documentPath": "social/published/a59e554e6a6972f52c2b10264375c68d34c9b5d78575f1f12a9c15e56e21717b.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-live-portrait",
+      "name": "Event status (portrait)",
+      "description": "The event's live status (in progress or finished) and current stage, with tournament branding. Portrait layout.",
+      "category": "event",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "be9034caf7d68d54808694a6b7d5616997c05cf40b0e0c8f8f4f7a7845b9671e",
+      "documentPath": "social/published/be9034caf7d68d54808694a6b7d5616997c05cf40b0e0c8f8f4f7a7845b9671e.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-live-square",
+      "name": "Event status (square)",
+      "description": "The event's live status (in progress or finished) and current stage, with tournament branding. Square layout.",
+      "category": "event",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "d33ee4cbe14ad1ab5846ec5a72eeb5d8ac7dc76604497cc66c61fb7a5b494df6",
+      "documentPath": "social/published/d33ee4cbe14ad1ab5846ec5a72eeb5d8ac7dc76604497cc66c61fb7a5b494df6.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-live-story",
+      "name": "Event status (story)",
+      "description": "The event's live status (in progress or finished) and current stage, with tournament branding. Story layout.",
+      "category": "event",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "597942f65ccb1515d49260588dbaba349fc7db827a9e70a9d9d28a1e54c63382",
+      "documentPath": "social/published/597942f65ccb1515d49260588dbaba349fc7db827a9e70a9d9d28a1e54c63382.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-recap-landscape",
+      "name": "Event wrap (landscape)",
+      "description": "A dusky end-of-day card with the event's status and stage. Landscape layout.",
+      "category": "recap",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "80cf9e8ebe92a8da7cb8591fbb832eea0e78b742222af5c1fe4dce3ca8a4dfa4",
+      "documentPath": "social/published/80cf9e8ebe92a8da7cb8591fbb832eea0e78b742222af5c1fe4dce3ca8a4dfa4.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-recap-portrait",
+      "name": "Event wrap (portrait)",
+      "description": "A dusky end-of-day card with the event's status and stage. Portrait layout.",
+      "category": "recap",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "a8840fc52699fe916cd207774026f77f6925ac4db96619fcba092fca431dd819",
+      "documentPath": "social/published/a8840fc52699fe916cd207774026f77f6925ac4db96619fcba092fca431dd819.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-recap-square",
+      "name": "Event wrap (square)",
+      "description": "A dusky end-of-day card with the event's status and stage. Square layout.",
+      "category": "recap",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "34cfcf280e307cf98fda659b5801f7f407215261a48380b298526a073b1d7f1c",
+      "documentPath": "social/published/34cfcf280e307cf98fda659b5801f7f407215261a48380b298526a073b1d7f1c.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-recap-story",
+      "name": "Event wrap (story)",
+      "description": "A dusky end-of-day card with the event's status and stage. Story layout.",
+      "category": "recap",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#1a0a14",
+        "#ff5c94",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "8885f4fdbfb4256e7bcbde91c0ef7bdbbb491dc9f758a473c600041604267176",
+      "documentPath": "social/published/8885f4fdbfb4256e7bcbde91c0ef7bdbbb491dc9f758a473c600041604267176.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-stage-landscape",
+      "name": "Stage update (landscape)",
+      "description": "A clean stage update: what the event is playing now and its status. Landscape layout.",
+      "category": "event",
+      "preset": "xLandscape",
+      "width": 1600,
+      "height": 900,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "1bb7fb880aa90fb0ce4e731900e2dd2097acff3cf743bf4e03159284bacd1404",
+      "documentPath": "social/published/1bb7fb880aa90fb0ce4e731900e2dd2097acff3cf743bf4e03159284bacd1404.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-stage-portrait",
+      "name": "Stage update (portrait)",
+      "description": "A clean stage update: what the event is playing now and its status. Portrait layout.",
+      "category": "event",
+      "preset": "portrait",
+      "width": 1080,
+      "height": 1350,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "362abd7699e77a7f26b8fa485d9239093f521f85c94d2ab0dcc5a3e05f9758cd",
+      "documentPath": "social/published/362abd7699e77a7f26b8fa485d9239093f521f85c94d2ab0dcc5a3e05f9758cd.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-stage-square",
+      "name": "Stage update (square)",
+      "description": "A clean stage update: what the event is playing now and its status. Square layout.",
+      "category": "event",
+      "preset": "square",
+      "width": 1080,
+      "height": 1080,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "691a65450b65e4f04ef07193b2fa0106a1962fb3e39bcdb7e33c5519bb09b5b2",
+      "documentPath": "social/published/691a65450b65e4f04ef07193b2fa0106a1962fb3e39bcdb7e33c5519bb09b5b2.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
+    },
+    {
+      "id": "starter-event-status-stage-story",
+      "name": "Stage update (story)",
+      "description": "A clean stage update: what the event is playing now and its status. Story layout.",
+      "category": "event",
+      "preset": "story",
+      "width": 1080,
+      "height": 1920,
+      "colors": [
+        "#0b1630",
+        "#5b8cff",
+        "#ffffff"
+      ],
+      "published": true,
+      "contentHash": "c233b798ca47a9e212b69a2a1cbd6d50aa72531562437f9e5cba4df57b7a1dcc",
+      "documentPath": "social/published/c233b798ca47a9e212b69a2a1cbd6d50aa72531562437f9e5cba4df57b7a1dcc.json",
+      "dataTypes": [
+        "tournament",
+        "competition"
+      ],
+      "dataNeeds": []
     },
     {
       "id": "starter-event-yellow-poster",
