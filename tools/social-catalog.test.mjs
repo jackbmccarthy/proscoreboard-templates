@@ -397,3 +397,9 @@ test('event designs keep text boxes apart, champion cards carry no live stage or
     assert.ok(list.every((layer) => !/FINALIST|SILVER/.test(layer.text ?? '')), `${document.id} says runner-up`);
   }
 });
+
+test('event designs never pick a group by position, so an event with fewer groups never falls back to the sample', () => {
+  for (const document of eventDocuments) for (const layer of document.layers) {
+    if (layer.type === 'groupTable') assert.ok(['all', 'featured'].includes(layer.groupSelection), `${document.id}: ${layer.id}`);
+  }
+});
