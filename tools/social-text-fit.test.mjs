@@ -51,3 +51,28 @@ test('the renderer draws fitted lines at the fitted size', async () => {
     assert.ok(Number(/(\d+)px/.exec(drawn[0].font)[1]) < 60);
   } finally { globalThis.document = previous; }
 });
+
+test('a tournament logo draws at its own pixel size, contained when larger, never upscaled', async () => {
+  const png = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aC1sAAAAASUVORK5CYII=';
+  const draws = [];
+  const context = { font: '', fillStyle: '', globalAlpha: 1, fillRect() {}, save() {}, restore() {}, translate() {}, rotate() {}, scale() {},
+    drawImage(image, ...args) { if (args.length === 4) draws.push(args); } };
+  const previous = { document: globalThis.document, Image: globalThis.Image };
+  let natural = [0, 0];
+  globalThis.document = { createElement: () => ({ width: 0, height: 0, getContext: () => context }) };
+  globalThis.Image = class { constructor() { [this.naturalWidth, this.naturalHeight] = natural; } set src(value) { queueMicrotask(() => this.onload()); } };
+  const draw = async (size, align = 'center') => {
+    natural = size; draws.length = 0;
+    const layer = { id: 'logo', type: 'image', component: 'tournamentLogo', src: '', align, color: '#ffffff', fill: '#ffffff', fontFamily: 'Arial, sans-serif',
+      fontSize: 48, fontWeight: '800', letterSpacing: 0, opacity: 1, rotation: 0, x: 0, y: 0, width: 220, height: 220 };
+    await renderSocialGraphic({ width: 1080, height: 1080, backgroundColor: '#000000', layers: [layer] }, { tournamentLogo: png });
+    return draws[0];
+  };
+  try {
+    assert.deepEqual(await draw([64, 64]), [-32, -32, 64, 64], 'a small logo keeps its 64 x 64 pixels, centred');
+    assert.deepEqual(await draw([880, 440]), [-110, -55, 220, 110], 'a large wide logo is contained with its 2:1 aspect');
+    assert.deepEqual(await draw([400, 1000]), [-44, -110, 88, 220], 'a tall logo is contained to the box height');
+    assert.deepEqual(await draw([100, 40], 'left'), [-110, -20, 100, 40], 'left aligned at its own size');
+    assert.deepEqual(await draw([100, 40], 'right'), [10, -20, 100, 40], 'right aligned at its own size');
+  } finally { Object.assign(globalThis, previous); }
+});

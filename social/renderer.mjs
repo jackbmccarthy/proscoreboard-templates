@@ -70,9 +70,13 @@ async function loadImage(source) {
   if (image.naturalWidth * image.naturalHeight > 32_000_000) throw new Error('Imported image exceeds 32 megapixels.');
   return image;
 }
-/** A logo drawn whole inside its layer: scaled to fit, centred vertically, placed left, centre or right by the layer's align. */
+/**
+ * A logo drawn whole inside its layer at its own pixel size (Jack, 2026-12-22: "if a logo is present, use the original
+ * pixel height width"): never upscaled, scaled down only to fit (contained, aspect kept), centred vertically and placed
+ * left, centre or right by the layer's align.
+ */
 function drawContainImage(context, image, layer) {
-  const scale = Math.min(layer.width / image.naturalWidth, layer.height / image.naturalHeight);
+  const scale = Math.min(1, layer.width / image.naturalWidth, layer.height / image.naturalHeight);
   const width = image.naturalWidth * scale, height = image.naturalHeight * scale;
   const x = layer.align === 'left' ? -layer.width / 2 : layer.align === 'right' ? layer.width / 2 - width : -width / 2;
   context.drawImage(image, x, -height / 2, width, height);
